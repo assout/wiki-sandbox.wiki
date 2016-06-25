@@ -16,7 +16,6 @@
 - [test](_Footer)
 - [Fumi aphorism](fumi-aphorism)
 - [Git](git)
-- [Memolist [![Build Status](https://travis-ci.org/assout/memolist.svg?branch=master)](https://travis-ci.org/assout/memolist)](Home)
 - [Improve skill](improve-skill)
 - [Japanese - 日本語について](japanese)
 - [Java](java)
