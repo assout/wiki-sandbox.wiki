@@ -1,3 +1,5 @@
+[[_TOC_]]
+
 - [Amazon Web Services (AWS)](amazon-web-services-(aws))
 - [Ansible](ansible)
 - [Aphorism](aphorism)
