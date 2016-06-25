@@ -56,6 +56,11 @@ Categories: []
 
         git commit -v
 
+- 以前のコミットメッセージを利用する
+
+        git commit -c HEAD
+        git commit -c HEAD^
+
 ### diff - 差分を見る
 
 - 作業ツリーとステージングエリア間
