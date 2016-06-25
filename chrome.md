@@ -37,6 +37,7 @@ Categories: []
 - _jsshell_
 - _textlint_
 - _μBlock Origin_
+- _Wiki Search for GitHub_
 
 ### Display order
 
@@ -57,6 +58,7 @@ Categories: []
 1. _cVim(chromium-vim)_
 1. _JSONView_
 1. _Markdown Linker_
+1. _Wiki Search for GitHub_
 1. _Disable Extensions Temporarily_
 
 ### Unused
