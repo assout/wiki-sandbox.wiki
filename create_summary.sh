@@ -9,6 +9,6 @@ cat << EOS > "${summary_file}"
 EOS
 
 for target in *.md ; do
-  title=$(head -1 "${target}" | sed -e 's/# Title: //g')
+  title=$(head -1 "${target}" | sed -e 's/# //g')
   echo "    - [${title}](${target})" >> "${summary_file}"
 done
