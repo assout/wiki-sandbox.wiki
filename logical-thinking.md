@@ -1,4 +1,4 @@
-# Title: Logical Thinking
+# Logical Thinking
 
 Date: 2015-08-29 16:50
 Tags: []

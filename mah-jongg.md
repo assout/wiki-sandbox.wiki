@@ -1,4 +1,4 @@
-# Title: Mah-jongg
+# Mah-jongg
 
 Date: 2015-09-26 17:34
 Tags: []

@@ -1,4 +1,4 @@
-# Title: Amazon Web Services (AWS)
+# Amazon Web Services (AWS)
 
 Date: 2016-02-09 14:32
 Tags: []

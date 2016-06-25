@@ -1,4 +1,4 @@
-# Title: Japanese - 日本語について
+# Japanese - 日本語について
 
 Date: 2016-01-04 14:07
 Tags: []

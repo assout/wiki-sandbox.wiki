@@ -1,4 +1,4 @@
-# Title: Software testing
+# Software testing
 
 Date: 2015-08-17 19:36
 Tags: []

@@ -1,4 +1,4 @@
-# Title: Aphorism
+# Aphorism
 
 Date: 2015-01-21 14:59
 Tags: []

@@ -1,4 +1,4 @@
-# Title: Create note rules
+# Create note rules
 
 Date: 2014-11-25 16:42
 Tags: []

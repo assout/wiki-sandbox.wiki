@@ -1,4 +1,4 @@
-# Title: Stationery
+# Stationery
 
 Date: 2015-09-28 18:08
 Tags: []

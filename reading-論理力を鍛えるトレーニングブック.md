@@ -1,4 +1,4 @@
-# Title: Reading 論理力を鍛えるトレーニングブック
+# Reading 論理力を鍛えるトレーニングブック
 
 Date:
 Tags: []

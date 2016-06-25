@@ -1,4 +1,4 @@
-# Title: Java
+# Java
 
 Date: 2014-12-10 19:01
 Tags: []

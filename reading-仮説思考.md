@@ -1,4 +1,4 @@
-# Title: Reading 仮説思考
+# Reading 仮説思考
 
 Date: 2015-08-30 17:48
 Tags: []

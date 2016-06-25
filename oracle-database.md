@@ -1,4 +1,4 @@
-# Title: Oracle Database
+# Oracle Database
 
 Date: 2014-11-27 10:42
 Tags: []

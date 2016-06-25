@@ -1,4 +1,4 @@
-# Title: Redmine
+# Redmine
 
 Date: 2014-09-09 13:44
 Tags: []

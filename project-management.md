@@ -1,4 +1,4 @@
-# Title: Project Management
+# Project Management
 
 Date: 2016-06-07 22:42
 Tags: []

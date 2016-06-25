@@ -1,4 +1,4 @@
-# Title: Windows / Command Prompt
+# Windows / Command Prompt
 
 Date: 2014-12-04 15:00
 Tags: []

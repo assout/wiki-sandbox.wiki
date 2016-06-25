@@ -1,4 +1,4 @@
-# Title: UML
+# UML
 
 Date: 2015-01-27 10:29
 Tags: []

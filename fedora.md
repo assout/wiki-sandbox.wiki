@@ -1,4 +1,4 @@
-# Title: Fedora
+# Fedora
 
 Date: 2015-01-25 14:59
 Tags: []

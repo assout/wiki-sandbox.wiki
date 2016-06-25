@@ -1,4 +1,4 @@
-# Title: Ansible
+# Ansible
 
 Date: 2015-10-24 22:53
 Tags: []

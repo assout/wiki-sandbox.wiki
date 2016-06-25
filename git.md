@@ -1,4 +1,4 @@
-# Title: Git
+# Git
 
 Date: 2015-02-02 22:13
 Tags: []
