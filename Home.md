@@ -7,8 +7,8 @@ memolist
 Linux
 
 ```
-git clone git@github.com:assout/memolist.git
-cd memolist
+git clone https://github.com/assout/memolist.wiki.git
+cd memolist.wiki
 ./symlink.sh
 ```
 
