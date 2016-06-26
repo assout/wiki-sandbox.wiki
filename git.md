@@ -239,7 +239,7 @@ Categories: []
 
 ### rebase - 履歴を書き換える
 
-- コミットの順番を変える
+- pick - コミットの順番を変える
 
         git rebase -i HEAD~3
         pick xx..
@@ -251,7 +251,7 @@ Categories: []
         pick yy..
         保存して終了
 
-- コミットを圧縮(squash)
+- squash - コミットを圧縮
 
         git rebase -i HEAD~3
         pick xx..
@@ -263,7 +263,17 @@ Categories: []
         pick zz..
         保存して終了(xxとyyが圧縮)
 
-- コミットメッセージを変える
+- edit - コミット内容を変更する
+
+        git rebase -i HEAD^^
+        // 対象をedit
+        // 変更内容をadd
+        git commit --amend
+        git rebase --continue
+
+    Refs: [Git ふたつ以上前のコミットにはcommit--amend できないの-Qiita](http://qiita.com/YumaInaura/items/4f00367fc1a140b61bc7)
+
+- reword - コミットメッセージを変える
 
         git rebase -i HEAD~3
         reword xx..
@@ -431,16 +441,6 @@ Categories: []
 
 - detached HEAD状態から元に戻すコマンド
     [detached HEAD状態から元に戻すコマンド (git, checkout, fix a detached HEAD, .git/HEAD, refs/heads/master) - いろいろ備忘録日記](http://devlights.hatenablog.com/entry/20130417/p1)
-
-- 二つ以上前のコミットをやり直す
-
-        git rebase -i HEAD^^
-        // 対象をedit
-        // 変更内容をadd
-        git commit --amend
-        git rebase --continue
-
-    Refs: [Git ふたつ以上前のコミットにはcommit--amend できないの-Qiita](http://qiita.com/YumaInaura/items/4f00367fc1a140b61bc7)
 
 ## Configuration
 

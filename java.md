@@ -98,6 +98,12 @@ UncheckedIOException例外クラスは、従来からある検査例外java.io.I
     - @version : 現在のバージョン
         - メソッドに対しては指定不可
 
+### Test
+
+- コンストラクタ
+    - コンストラクタをpackage privateスコープにする
+    - テストソースの同一パッケージにファクトリユーテリティ作る
+
 ## Other command
 
 - javadoc生成
