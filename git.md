@@ -263,6 +263,11 @@ Categories: []
         pick zz..
         保存して終了(xxとyyが圧縮)
 
+- コミットメッセージを変える
+
+        git rebase -i HEAD~3
+        reword xx..
+
 - 元に戻す(rebase直後の場合のみ!)
 
         git reset --hard ORIG_HEAD
