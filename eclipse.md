@@ -6,8 +6,6 @@ Categories: []
 
 <!-- toc -->
 
-[[_TOC_]]
-
 ---
 
 ## Prelude
