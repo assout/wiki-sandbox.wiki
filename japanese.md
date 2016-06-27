@@ -4,8 +4,6 @@ Date: 2016-01-04 14:07
 Tags: []
 Categories: []
 
-<!-- toc -->
-
 ---
 
 ## Synonym - 類義語

@@ -4,8 +4,6 @@ Date: 2015-08-16 20:11
 Tags: []
 Categories: []
 
-<!-- toc -->
-
 ---
 
 ## Gem

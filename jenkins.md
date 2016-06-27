@@ -4,8 +4,6 @@ Date: 2015-12-15 21:38
 Tags: []
 Categories: []
 
-<!-- toc -->
-
 ---
 
 ## Plug-ins

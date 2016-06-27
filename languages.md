@@ -4,8 +4,6 @@ Date: 2015-10-01 11:08
 Tags: []
 Categories: []
 
-<!-- toc -->
-
 ---
 
 ## Prelude
@@ -34,6 +32,10 @@ Categories: []
     - 複数行置換
 
             perl -0pe 's/aaa\nbbb/ccc/m' foo.txt
+
+        - 複数の空行を1つに置換
+
+                perl -0pe 's/\n\n\n/\n/m' foo.txt
 
     - 置換後保存
 

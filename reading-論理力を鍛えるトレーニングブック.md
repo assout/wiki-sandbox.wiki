@@ -4,8 +4,6 @@ Date:
 Tags: []
 Categories: []
 
-<!-- toc -->
-
 ---
 
 ## prelude

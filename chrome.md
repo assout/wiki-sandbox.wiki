@@ -4,8 +4,6 @@ Date: 2014-11-13 11:54
 Tags: []
 Categories: []
 
-<!-- toc -->
-
 ---
 
 ## Extensions

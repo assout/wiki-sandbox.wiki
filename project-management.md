@@ -4,8 +4,6 @@ Date: 2016-06-07 22:42
 Tags: []
 Categories: []
 
-<!-- toc -->
-
 ---
 
 ## WBS(Work Breakdown Structure)

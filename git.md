@@ -4,8 +4,6 @@ Date: 2015-02-02 22:13
 Tags: []
 Categories: []
 
-<!-- toc -->
-
 ---
 
 ## Basic usage

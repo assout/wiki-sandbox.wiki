@@ -4,8 +4,6 @@ Date: 2015-08-01 16:50
 Tags: []
 Categories: []
 
-<!-- toc -->
-
 ---
 
 ## Notes

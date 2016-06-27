@@ -4,8 +4,6 @@ Date: 2014-12-10 19:01
 Tags: []
 Categories: []
 
-<!-- toc -->
-
 ---
 
 ## Prelude
@@ -268,6 +266,14 @@ Refs:
         mvn dependency:tree -Dverbose -Dincludes=commons-collections
 
     Refs: [ApacheMavenDependencyPlugin&#x2013;Resolvingconflictsusingthedependencytree](https://maven.apache.org/plugins/maven-dependency-plugin/examples/resolving-conflicts-using-the-dependency-tree.html)
+
+- 依存関係を分析
+
+        dependency:analyze : analyzes the dependencies of this project and determines which are: used and declared; used and undeclared; unused and declared.
+        dependency:analyze-dep-mgt : analyzes your projects dependencies and lists mismatches between resolved dependencies and those listed in your dependencyManagement section.
+        dependency:analyze-only : is the same as analyze, but is meant to be bound in a pom. It does not fork the build and execute test-compile.
+        dependency:analyze-report : analyzes the dependencies of this project and produces a report that summarises which are: used and declared; used and undeclared; unused and declared.
+        dependency:analyze-duplicate : analyzes the <dependencies/> and <dependencyManagement/> tags in the pom.xml and determines the duplicate declared dependencies.
 
 ### Maven Help Plugin
 

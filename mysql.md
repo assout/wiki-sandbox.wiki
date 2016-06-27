@@ -4,8 +4,6 @@ Date: 2015-08-10 16:35
 Tags: []
 Categories: []
 
-<!-- toc -->
-
 ---
 
 ## Commands
