@@ -1,3 +1,4 @@
+
 # Windows / Command Prompt
 
 Date: 2014-12-04 15:00
@@ -307,7 +308,7 @@ ${HOME}/.npmrcを作成
 - ghqで取得
 
         ghq get https://github.com/assout/dotfiles/
-        ghq get https://github.com/assout/memolist/
+        ghq get https://github.com/assout/memolist.wiki/
         ghq get https://github.com/assout/scripts/
         ghq get https://github.com/assout/todo.txt-note
         ghq get https://github.com/assout/todo.txt-p
@@ -526,7 +527,7 @@ ShellCheckをインストール
             - utf-8
                 - {for migemo dict}
     - .ssh
-    - memolist@
+    - memolist.wiki@
 
 以下のディレクトリを↑の場所に変更
 
@@ -581,7 +582,7 @@ ShellCheckをインストール
 
 - /d/admin配下のGithub管理してないもの
     - Documents
-    - memolist
+    - memolist.wiki
         - local
     - scripts
         - local
