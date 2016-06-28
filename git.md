@@ -61,6 +61,8 @@ Categories: []
 
 ### diff - 差分を見る
 
+見る対象
+
 - 作業ツリーとステージングエリア間
 
         git diff
@@ -81,6 +83,16 @@ Categories: []
 
         git diff <revision>
         git diff HEAD^
+
+表示オプション
+
+- ファイル名のみ
+
+        git diff --name-only
+
+- パス指定
+
+        git diff *main*
 
 ### branch, checkout - ブランチを操作する
 
