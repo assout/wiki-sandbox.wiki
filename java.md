@@ -14,7 +14,7 @@ Categories: []
 
 ### Code idiom
 
-- {}をただのブロックとして使用可能。テストケースとかで、同じ変数名をコピペしたいとかの時に重宝する。
+- {}をただのブロックとして使用可能。テストケースとかで、同じ変数名をコピー&ペーストしたいとかの時に重宝する。
     ただ、ややこしいし、無駄に複雑に見えるのでプロダクトコードでは使わないこと！
 
         // 以下は変数名重複とならない
@@ -104,7 +104,7 @@ UncheckedIOException例外クラスは、従来からある検査例外java.io.I
 
 ## Other command
 
-- javadoc生成
+- Javadoc生成
 
         javadoc -d D:/admin/Desktop/javadoc -encoding "utf-8" -charset "utf-8" *.java
 
@@ -127,8 +127,8 @@ UncheckedIOException例外クラスは、従来からある検査例外java.io.I
 - GlassFish:
     GlassFishは、サンを中心としたオープンソース・コミュニティと、同コミュニティで開発されたJava EE準拠のアプリケーションサーバの名称である。
 - WildFly
-    JBossが開発するOSSのJavaEEアプリケーションサーバ
-- JAAS（Java Authentication and Authorization Service）
+    JBossが開発するOSSのJava EEアプリケーションサーバ
+- JAAS（Java Authentication and Authorization Service）。
     認証を実現するための標準API
     - JAAS認証    ・IDやパスワードなどを利用して認証を行うことで、ユーザーの正当性を判定
         Javaを実行しているユーザーに正当性があることを確認
@@ -200,7 +200,7 @@ Refs: [javac - Java プログラミング言語コンパイラ](http://docs.orac
             set MAVEN_OPTS=-Xmx2048M
 
         Refs: [Maven2で大きなメモリ領域を割り当てる - wutseのダイアリー](http://d.hatena.ne.jp/wutse/20071102/1193975925)
-    - eclipseで実施
+    - Eclipseで実施
             "Run As" - "Maven Build", click on the "JRE" tab, enter VM args e.g. : -Xms128M -Xmx512M
         Refs: [memory - Increase heap size in m2e Eclipse plugin - Stack Overflow](http://stackoverflow.com/questions/7899221/increase-heap-size-in-m2e-eclipse-plugin)
 

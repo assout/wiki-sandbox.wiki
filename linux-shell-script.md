@@ -219,7 +219,7 @@ Refs: [Can ${var} parameter expansion expressions be nested in bash? - Stack Ove
         piyo
         EOS
 
-- 簡易ヒアドキュメント？(ぐぐっても出てこない。`tldr bc`でみつけた)
+- 簡易ヒアドキュメント？ (ぐぐっても出てこない。`tldr bc`でみつけた)
 
         cat <<< abc
         bc <<< "1 + 2"
@@ -295,7 +295,7 @@ Important:
             grep -lroP "public class .+Test[\s\S]*?(?=static class)" . --include="*Test.java"
             grep -lroP "public\s(final\s)?class\s.+Test[\s\S]*?(?=static\s(final\s)?class)" . --include="*Test. java" | v -
 
-    - 否定先読み - (?!regex)
+    - 否定先読み - (?! regex)
 
             "Windows (?!95|98|NT|2000)" は、"Windows 3.1" の "Windows" には一致するが、"Windows 2000" の "Windows" には一致しない。
 
@@ -723,7 +723,7 @@ Refs: [DigiLoog » Linuxの各圧縮コマンド実行速度と圧縮率を測�
             nkf -g filename
             nkf -g *.txt
 
-    - UTF8に変換
+    - UTF-8に変換
 
             nkf -w filename
 
@@ -731,7 +731,7 @@ Refs: [DigiLoog » Linuxの各圧縮コマンド実行速度と圧縮率を測�
 
             nkf -s filename
 
-    - UTF8に変換し上書き
+    - UTF-8に変換し上書き
 
             nkf -w --overwrite *.java *.java
 
@@ -820,7 +820,7 @@ Refs: [DigiLoog » Linuxの各圧縮コマンド実行速度と圧縮率を測�
 
             ulimit -a
 
-    - ファイル・ディスクリプタの数を最大N個に制限する
+    - ファイル・記述子の数を最大N個に制限する
 
             ulimit -n 1024
 
@@ -832,7 +832,7 @@ Refs: [DigiLoog » Linuxの各圧縮コマンド実行速度と圧縮率を測�
 
             /etc/security/limits.conf
 
-        - ファイルディスクリプタ
+        - ファイル記述子
 
                 @group soft nofile 4096
                 @group hard nofile 4096

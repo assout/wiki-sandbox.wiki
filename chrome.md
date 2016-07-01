@@ -78,11 +78,11 @@ Categories: []
     - Appearance
         - Use f-Mode Animation : unchecked
     - Key Mapping
-        - setup from github managed dotfiles.
+        - setup from GitHub managed dotfiles.
 - _Shortcut Manager_ : Vichrome でのマッピングキーを無効にするため(誤爆防止) : Vichrome 使わなくなったので不要
     - Ctrl + F : 1ページ下へ
     - Ctrl + H : 左のタブを選択する
-    - Ctrl + J : javascript:document.forms[0].submit()
+    - Ctrl + J : JavaScript:document.forms[0].submit()
     - Ctrl + K : disable
     - Ctrl + L : 右のタブを選択する
     - Ctrl + Shit + H : 左のタブを閉じる

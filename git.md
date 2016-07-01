@@ -120,7 +120,7 @@ Categories: []
 
         git checkout -b new-feature origin/new-feature
 
-- マージでコンフリクトした際にどちらかのブランチの内容を適用 (git merge, conflict, checkout, --ours, --theirs)
+- マージでコンフリクトした際にどちらかのブランチの内容を適用 (Git merge, conflict, checkout, --ours, --theirs)
     - マージ先を優先する場合:
 
             git checkout --ours hoge.txt
@@ -185,7 +185,7 @@ Categories: []
 
             git log -Shoge -p
 
-- git logでコミットメッセージを検索する方法(コミットログでフィルタリング)
+- Git logでコミットメッセージを検索する方法(コミットログでフィルタリング)
 
         git log --grep hoge
         git log --grep hoge -p
@@ -372,7 +372,7 @@ Categories: []
         git remote add origin git@github.com:(githubのid)/(リポジトリ).git
         git push -u origin master
 
-- gitのリモートリポジトリoriginのURLを変更する
+- GitのリモートリポジトリoriginのURLを変更する
 
         git remote set-url origin git@git.example.com:foo/bar.git
 
@@ -399,13 +399,13 @@ Categories: []
             git show HEAD^^^
             git show HEAD~~~
 
-- リモートのgitブランチをローカルにチェックアウトする
+- リモートのGitブランチをローカルにチェックアウトする
 
         git branch -a
         git fetch
         git checkout -b other_branch origin/other_branch
 
-- gitの歴史に残っているユーザー名やメールアドレスを書き換える
+- Gitの歴史に残っているユーザー名やメールアドレスを書き換える
 
         git filter-branch -f --commit-filter '
         GIT_AUTHOR_NAME="assout"
@@ -434,14 +434,14 @@ Categories: []
 
         git mergetool
 
-- git diffで新規追加したファイルをdiff結果に含める
+- Git diffで新規追加したファイルをdiff結果に含める
 
         git add -N foo.txt
         git diff HEAD
 
     Refs: [git diffで新規追加したファイルをdiff結果に含める RainbowDevilsLand](http://rainbowdevil.jp/?p=1247)
 
-- gitでリモートのブランチにローカルを強制一致させたい時
+- Gitでリモートのブランチにローカルを強制一致させたい時
 
         git fetch origin
         git reset --hard origin/master
@@ -464,8 +464,8 @@ Categories: []
 - pre-commit by Yelp    : Star 774 : だめ。pipでhomeにbin入るし : [pre-commit by Yelp](http://pre-commit.com/)
 - pre-commit(jish)      : Star 607 : [GitHub - jish/pre-commit: A slightly improved pre-commit hook for git](https://github.com/jish/pre-commit)
     - -> これにする(シンプル)
-- git-hooks (Meyer)     : Star 661 : メンテされてないっぽい: [Meta Magic: Managing project, user, and global git hooks](http://benjamin-meyer.blogspot.jp/2010/06/managing-project-user-and-global-git.html)
-- git-hooks (git-hooks) : Star 121 : : [Git-hooks by git-hooks](http://git-hooks.github.io/git-hooks/)
+- Git-hooks (Meyer)     : Star 661 : メンテされてないっぽい: [Meta Magic: Managing project, user, and global git hooks](http://benjamin-meyer.blogspot.jp/2010/06/managing-project-user-and-global-git.html)
+- Git-hooks (git-hooks) : Star 121 : : [Git-hooks by git-hooks](http://git-hooks.github.io/git-hooks/)
 
 ## Github
 

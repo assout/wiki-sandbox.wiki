@@ -77,8 +77,8 @@ Categories: []
 ## Add-in
 
 - Relax Tools                                      : 主にオートシェイプ内文字列検索のための使用 : [Releases · RelaxTools/RelaxTools-Addin](https://github.com/RelaxTools/RelaxTools-Addin/releases)
-- taskline - エクセルガントチャート                : [EXCELマクロでガントチャートを作ってみた - ITレシピ](http://mitsuyahiromi.sakura.ne.jp/fswiki/wiki.cgi?page=EXCEL%A5%DE%A5%AF%A5%ED%A4%C7%A5%AC%A5%F3%A5%C8%A5%C1%A5%E3%A1%BC%A5%C8%A4%F2%BA%EE%A4%C3%A4%C6%A4%DF%A4%BF)
-- エクセルパスワード瞬時解除ForExcel2007/2010/2013 : [エクセルパスワード瞬時解除ForExcel2007/2010/2013の詳細情報 : Vector ソフトを探す！](http://www.vector.co.jp/soft/winnt/business/se499814.html)
+- taskline - Excelガントチャート                : [EXCELマクロでガントチャートを作ってみた - ITレシピ](http://mitsuyahiromi.sakura.ne.jp/fswiki/wiki.cgi?page=EXCEL%A5%DE%A5%AF%A5%ED%A4%C7%A5%AC%A5%F3%A5%C8%A5%C1%A5%E3%A1%BC%A5%C8%A4%F2%BA%EE%A4%C3%A4%C6%A4%DF%A4%BF)
+- Excelパスワード瞬時解除ForExcel2007/2010/2013 : [エクセルパスワード瞬時解除ForExcel2007/2010/2013の詳細情報 : Vector ソフトを探す！](http://www.vector.co.jp/soft/winnt/business/se499814.html)
 
 ### Deprecated
 
@@ -195,7 +195,7 @@ Categories: []
 - 改行コードを検索/置換する Refs: [セル内の改行を検索/置換する 日経トレンディネット](http://trendy.nikkeibp.co.jp/article/tec/excel/20040308/107599/?rt=nocnt)
         [検索する文字列]ボックスで`<C-J>`を入力
 - 全角英数字を半角に変換
-    - -> RelaxTools 使う(標準でやろうとすると意外とめんどい(一旦関数適用してコピペとか))
+    - -> RelaxTools 使う(標準でやろうとすると意外とめんどい(一旦関数適用してコピー&ペーストとか))
 - 数式セルのみ選択(一括で書式変更などするため)
     - ホーム
         - 編集
@@ -230,7 +230,7 @@ Categories: []
 - テーブル全体
     - 書式
         - 罫線 : 真ん中行を取り消し線に変更
-- 既定に設定
+- デフォルトに設定
 
 TODO: 作成したテーブルスタイルはブック内しか利用できない
 

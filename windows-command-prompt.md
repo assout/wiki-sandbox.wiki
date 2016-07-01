@@ -70,7 +70,7 @@ Categories: []
 
 Caution:
 
-- エクセルアドインは Refs: [microsoft-exel](microsoft-excel)
+- Excelアドインは Refs: [microsoft-exel](microsoft-excel)
 - MSYS2内で利用するものは Refs: [MSYS2](#user-content-msys2)
 
 #### Installing
@@ -106,7 +106,7 @@ Caution:
 - _DropCompres_                    : 一括unzipなどで使用。基本MSYS2で行うがたまに使う
 - _FileSum_                        : 基本MSYS2(du,df)を使う
 - _Flexible Renamer_               : 基本MSYS2(rename,mv)を使う
-- _Git for Windows (Portable Git)_ : 基本MSYS2を使うが初回cloneできないことがあるためこっちのgit-cmd.exe使う Refs: [Releases ・ git-for-windows/git ・ GitHub](https://github.com/git-for-windows/git/releases)
+- _Git for Windows (Portable Git)_ : 基本MSYS2を使うが初回cloneできないことがあるためこっちのGit-cmd.exe使う Refs: [Releases ・ git-for-windows/git ・ GitHub](https://github.com/git-for-windows/git/releases)
 - _SQL Developer_
 - _SizeOf_                         : Java インスタンスのメモリサイズ計測 Refs: [いー ドット ぷりんとすたっくとれーす : Javaのインスタンスが使っているメモリサイズをみたい](http : //edotprintstacktrace.blogspot.jp/2007/04/java.html)
 - _TeraTerm_                       : 基本MSYS2 (ssh)を使う
@@ -201,7 +201,7 @@ Refs: [Vimを使う上でのIME(日本語入力)の取り扱い with AutoHotKey]
 
     Refs: [msys2での$HOMEとOpenSSHでのホームディレクトリの違い - Qiita](http://qiita.com/nana4gonta/items/622571c66bfe7f1c7150)
 
-- Workaround for git
+- Workaround for Git
     - http,httpsプロトコルの際のユーザID,パスワード省略
 
             cat << EOS >> ~/.netrc 2>&1
@@ -222,7 +222,7 @@ Refs: [Vimを使う上でのIME(日本語入力)の取り扱い with AutoHotKey]
             # Eclipse(EGit)から参照できるように以下にsystemのgitconfigを作成。/etc/gitconfigが存在することが前提
             ln -sf /etc /d/etc
 
-- hostsをwindowsと共用する(二重管理が嫌なため。またsshが/etc/hostsのほう見ないっポイ)
+- hostsをWindowsと共用する(二重管理が嫌なため。またsshが/etc/hostsのほう見ないっポイ)
 
         ln -s /c/Windows/System32/drivers/etc/hosts /etc/hosts
 
@@ -315,7 +315,7 @@ ${HOME}/.npmrcを作成
         ghq get https://github.com/github/hub
         ghq get https://github.com/timpulver/todo.txt-graph
 
-- git hook用設定
+- Git hook用設定
     - コミット禁止文字列ファイルの作成
 
             touch ~/.git_prohibited_words
@@ -371,12 +371,12 @@ Refs: [mintty-color-schemes/base16-tomorrow.minttyrc at master ・ oumu/mintty-c
 
             start http://google.co.jp
 
-- Windowsパス形式をUnix形式に変換できる
+- Windowsパス形式をUNIX形式に変換できる
 
         cygpath $(pwd)
 
 - SJISのファイルをgrepしたい場合、一時的に Options - Text - Character setをSJISに変更する
-- maven 3.3.3では$HOME/.m2でなく$USERPROFILE/.m2を見るみたいなので、settings.xmlはC:\Users\admin\.m2に配置する
+- Maven 3.3.3では$HOME/.m2でなく$USERPROFILE/.m2を見るみたいなので、settings.xmlはC:\Users\admin\.m2に配置する
 
 ###### 文字化け関連
 
@@ -417,7 +417,7 @@ Refs: [mintty-color-schemes/base16-tomorrow.minttyrc at master ・ oumu/mintty-c
 
             ~/vimfiles/dict/gene95/GENE.TXT
 
-    - UTF8に変換
+    - UTF-8に変換
 
             nkf -w --overwrite ~/vimfiles/dict/gene95/GENE.TXT
 
@@ -522,9 +522,9 @@ ShellCheckをインストール
             - gene95
                 - GENE.TXT
             - utf-8
-                - {for migemo dict}
+                - {for Migemo dict}
     - .ssh
-    - memolist.wiki@
+    - memolist.Wiki@
 
 以下のディレクトリを↑の場所に変更
 
@@ -643,7 +643,7 @@ rem 処理するバッチファイルサンプル
 ググってもよくわからない。。
 
 - ジャンクションにcdした先にシンボリックリンクがあるとFunction not Implemented が出力されるのでシンボリックリンクを使う
-- シンボリックリンク上でgit pullが失敗するため、gitディレクトリはジャンクションを使う。
+- シンボリックリンク上でGit pullが失敗するため、gitディレクトリはジャンクションを使う。
 - シンボリックリンクで無効なパスのものを作ってしまうとExplorer上から削除できないことがあった
 
 大まかな違い Refs: [Windowsのジャンクション(junction)とシンボリック・リンク(symblic link)違い - Gobble up pudding](http://fa11enprince.hatenablog.com/entry/2015/07/25/231114)

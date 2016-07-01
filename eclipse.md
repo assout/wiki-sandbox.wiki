@@ -212,7 +212,7 @@ TasksにPackage Explorerで選択した範囲のみ表示する
 ### Useless
 
 - `Eclipse Color Theme`  : いらない
-- `File Bookmark Plugin` : <http://sourceforge.jp/projects/filebookmark/> : eclipse Luna だと使えないっぽい。。
+- `File Bookmark Plugin` : <http://sourceforge.jp/projects/filebookmark/> : Eclipse Luna だと使えないっぽい。。
 - `Subversive`           : Subversionもう使わない。
 - `m2e-subversive`       : Subversionもう使わない。: Check out as Maven Project が出るようになる: File - import - Maven - Check out Maven Projects from SCM - m2e Marketplace - m2e-subversive
 
@@ -452,7 +452,7 @@ Refs: [EclipseによるJavaアプリケーションのデバッグ](http://www.o
 - システムプロパティを設定してrun
         Run - Run configurations, select project, second tab: “Arguments”. Top box is for your program, bottom box is for VM arguments, e.g. -Dkey=value.
 - 特定のリビジョンに戻したい
-        ナビゲータービューで、元に戻したいファイルを右クリック→置換→HEAD改訂（またはローカルヒストリー）
+        ナビゲータービューで、元に戻したいファイルを右クリック→置換→HEAD改訂（またはローカルヒストリー）。
         置換機能で書き換えられる箇所を知りたい場合には、
         ナビゲータービューで、元に戻したいファイルを右クリック→比較→HEAD改訂（またはローカルヒストリー）
     Refs: [Eclipseでローカルのファイルを元に戻す方法 Hack](http://hack.aipo.com/archives/1447/)

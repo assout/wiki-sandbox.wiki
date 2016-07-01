@@ -289,7 +289,7 @@ e.g.
 - 固有名詞 : Japan, Suzuki, Sunday
 
 英語では、その名詞が**数えられるのか**、数えられるのであれば、
--*話題に初めて出てきたか、すでに共通認識のあるものか？**を重要視する。
+-*話題に初めて出てきたか、すでに共通認識のあるものか？ **を重要視する。
 
 ### 冠詞と名詞の関係
 
@@ -311,11 +311,11 @@ e.g.
 3. 決まった表現のなかでの無冠詞 :
     go to school, go to bed
 4. a/ an の特別用法:
-    aとanには「・・・につき、・・・ごとに」と意味で単位を表す用法がある。(We go shopping once a month.)
+    aとanには「…につき、・・・ごとに」と意味で単位を表す用法がある。(We go shopping once a month.)
 
 ### There is / are
 
-英語では「・・・に〜がいます」は「There is/are + 名詞」と表現する。(There is a bird in the tree.)
+英語では「…に〜がいます」は「There is/are + 名詞」と表現する。(There is a bird in the tree.)
 (この there は「そこに」という本来の意味はなく仮の主語のようなニュアンス)
 
 ## Lesson.12 - 進行形
@@ -363,7 +363,7 @@ be 動詞と全く同じパターン。
 - Masashi will not marry her.
 - Will Masashi marry her? -> Yes, he will. / No, he won't.
 
-### will は動詞を助ける？！
+### will は動詞を助ける?!
 
 will は動詞を助けるので、**助動詞**。
 
@@ -373,11 +373,11 @@ will は動詞を助けるので、**助動詞**。
 
 必須助動詞
 
-- will   : ・・・するよ
-- can    : ・・・することができる
-- must   : ・・・しなければならない
-- may    : ・・・かもしれない
-- should : ・・・するべき
+- will   : …するよ
+- can    : …することができる
+- must   : …しなければならない
+- may    : …かもしれない
+- should : …するべき
 
 ### 助動詞の種類いろいろ
 
@@ -450,59 +450,59 @@ Bob likes yellow color. -> What color does Bob like?
 
 結局、もともと名詞・形容詞・副詞だったものが、疑問詞になる！
 
-#### 1. what : 何を、何が、何の・・・ : 疑問代名詞 兼 疑問形容詞
+#### 1. what : 何を、何が、何の… : 疑問代名詞 兼 疑問形容詞
 
 [疑問代名詞として]
 
-What will be plan? (彼は**何を**計画する予定ですか？)
+What will be plan? (彼は**何を**計画する予定ですか？ )
 
 [疑問形容詞として]
 
 What color do you like?
 
-#### 2. which : どちらが、どれが、どちらの・・・ : 疑問代名詞 兼 疑問形容詞
+#### 2. which : どちらが、どれが、どちらの… : 疑問代名詞 兼 疑問形容詞
 
 [疑問代名詞として]
 
-Which is your card? (どちらがあなたのカードですか？)
+Which is your card? (どちらがあなたのカードですか？ )
 
 [疑問形容詞として]
 
-Which car is hers? (どちらの車が彼女のですか？)
+Which car is hers? (どちらの車が彼女のですか？ )
 
 #### 3. who : 誰、誰が : 疑問代名詞
 
-Who is she? (彼女は誰ですか？)
+Who is she? (彼女は誰ですか？ )
 
-Who broke this window? (誰がこの窓を割ったの？)
+Who broke this window? (誰がこの窓を割ったの？ )
 
 #### 4. whose : 誰のもの、誰の・・ : 疑問代名詞 兼 疑問形容詞
 
-Whose dress is that? (あれは誰のドレスですか？)
+Whose dress is that? (あれは誰のドレスですか？ )
 
-Whose is that truck? (あのトラックは誰のものですか？)
+Whose is that truck? (あのトラックは誰のものですか？ )
 
 #### 5. where : どこ : 疑問副詞
 
-Where did he improve his English? (どこで彼は英語を上達させたの？)
+Where did he improve his English? (どこで彼は英語を上達させたの？ )
 
 #### 6. when : いつ : 疑問副詞
 
-When will you order some oil? (いつオイルを注文する予定ですか？)
+When will you order some oil? (いつオイルを注文する予定ですか？ )
 
 #### 7. why : なぜ : 疑問副詞
 
-Why are you so tired? (なぜ君はそんなに疲れているの？)
+Why are you so tired? (なぜ君はそんなに疲れているの？ )
 
 #### 8. how : どのように、どれくらい : 疑問副詞
 
 [方法]
 
-How do you spell that? (そのつづりはどう書くんですか？)
+How do you spell that? (そのつづりはどう書くんですか？ )
 
 [程度]
 
-How old are you? (そのつづりはどう書くんですか？)
+How old are you? (そのつづりはどう書くんですか？ )
 
 ## Lesson.16 - 前置詞と名詞
 
@@ -514,10 +514,10 @@ How old are you? (そのつづりはどう書くんですか？)
 
 前置詞句は形容詞や副詞の役割を果たす。
 
-副詞の役割・・・  
+副詞の役割…  
 We met a whale and a shark in the sea. (私達は海中でクジラやサメに出会いました)
 
-形容詞の役割・・・  
+形容詞の役割…  
 She hates the crowd in a concert.
 
 [2] 自動詞＋前置詞 で目的語を取る

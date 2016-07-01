@@ -475,7 +475,7 @@ Categories: []
 3. rain, money, food, tennis, people, Australia, milk -> x : people is 可算名詞
 4. : -> o
     1. They study Japanese four hours a day.
-    2. The sun also rises.
+    2. The Sun also rises.
 
 #### L.12
 
