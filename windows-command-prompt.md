@@ -71,7 +71,7 @@ Categories: []
 
 Caution:
 
-- エクセルアドインは Refs: <2014-09-18-microsoft-excel.md>
+- エクセルアドインは Refs: [microsoft-exel](microsoft-excel)
 - MSYS2内で利用するものは Refs: <# MSYS2>
 
 #### Installing
