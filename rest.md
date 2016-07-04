@@ -1,6 +1,6 @@
 # REST (Representational State Transfer)
 
-DRepresentational State Transferate: 2016-06-30 19:10
+Date: 2016-06-30 19:10
 Tags: []
 Categories: []
 
