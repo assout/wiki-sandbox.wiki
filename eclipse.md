@@ -331,7 +331,7 @@ Ctrl+Shift+Dでクイック辞書検索
 
         Ctrl + Shift + c
 
-- References in Workspace - ワークスペース内を検索 :
+- References in Workspace - ワークスペース内を検索
 
         Ctrl + Shift + g
 
@@ -358,6 +358,18 @@ Ctrl+Shift+Dでクイック辞書検索
 - 呼び出し階層を開く :
 
         Ctrl + Alt + h
+
+- 名前変更 :
+
+        Alt + Shift + r
+
+- ソース編集関連のメニュー表示。メソッドのオーバーライドやコンストラクタ作成などをしたい時にメニューをこれで呼び出します。 :
+
+        Alt + Shift + s
+
+- refactorメニュー表示
+
+        Alt + Shift + t
 
 ### JUnit
 
@@ -390,14 +402,6 @@ Ctrl+Shift+Dでクイック辞書検索
 - 戻る :
 
         Alt + ← -> Ctrl + o
-
-- 名前変更 :
-
-        Alt + Shift + r -> gR
-
-- ソース編集関連のメニュー表示。メソッドのオーバーライドやコンストラクタ作成などをしたい時にメニューをこれで呼び出します。 :
-
-        Alt + Shift + s -> gm
 
 - Toggle Folding :
 
