@@ -5,9 +5,5 @@
             "addClass": true,
             "className": "toc"
         }
-    },
-    "introduction": {
-        "path": "Home.md",
-        "title": "your introduction title"
     }
 }
