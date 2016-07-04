@@ -7,7 +7,7 @@
         }
     },
     "introduction": {
-        "path": "home.md",
+        "path": "Home.md",
         "title": "your introduction title"
     }
 }
