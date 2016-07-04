@@ -432,9 +432,6 @@ Preferences
     - Interpreters
         - Add... : bash.exe - `D:\admin\msys64\usr\bin\bash.exe`
 
-#### Git
-
-
 #### ShellCheck
 
 Windowsでのインストール手順
