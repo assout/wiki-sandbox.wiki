@@ -339,10 +339,7 @@ ${HOME}/.npmrcを作成
 ##### Install with go
 
     go get github.com/yuroyoro/gommit-m
-
-##### Install with pip
-
-    pip install requests # for mattersend.py
+    go get github.com/42wim/matterstuff/mattertee
 
 ##### Others
 
