@@ -30,11 +30,12 @@ Categories: []
 markdown と互換性を持たせとく(途中で切り替えたりしやすいように)
 
 A1 シートタイトル
-B列 ## 節番号
+A列 ## 章
+A列 ### 節
 
 章題、節第、項題は下線を引く -> TODO: めんどくさい
 
 ## References
 
-[2014-11-25-create-note-rules.md]
+[create-note-rules](create-note-rules)
 
