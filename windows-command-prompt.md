@@ -314,7 +314,6 @@ ${HOME}/.npmrcを作成
         ghq get https://github.com/dwyl/english-words
         ghq get https://github.com/github/hub
         ghq get https://github.com/timpulver/todo.txt-graph
-        ghq get https://github.com/mtorromeo/matter
 
 - Git hook用設定
     - コミット禁止文字列ファイルの作成
@@ -340,8 +339,6 @@ ${HOME}/.npmrcを作成
 
     go get github.com/yuroyoro/gommit-m
     go get github.com/42wim/matterstuff/mattertee
-
-##### Others
 
 ##### Options...
 

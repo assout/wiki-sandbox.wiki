@@ -260,6 +260,11 @@ Categories: []
             ygn
             ygN
 
+- 外部コマンドへバッファの内容を渡す
+
+        :write !{cmd}
+        :help :write_c
+
 ### サブモード補完(CTRL-X補完)
 
 - ファイル名補完:
