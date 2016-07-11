@@ -452,6 +452,12 @@ Categories: []
 - detached HEAD状態から元に戻すコマンド
     [detached HEAD状態から元に戻すコマンド (git, checkout, fix a detached HEAD, .git/HEAD, refs/heads/master) - いろいろ備忘録日記](http://devlights.hatenablog.com/entry/20130417/p1)
 
+- 1ファイルだけ別のブランチから持ってくる
+
+        git checkout <ブランチ名> -- <ファイル名>
+
+    [Git 1ファイルだけ別のブランチから持ってくる - Qiita](http://qiita.com/oret/items/b646fcada9d89ed308c4)
+
 ## Configuration
 
 - 日本語のファイル名を表示できるようにする
