@@ -75,6 +75,12 @@ Caution:
 
 #### Installing
 
+- _Tar for Windows_ : `~/Tools`配下にインストール
+- _XZ Utils_ : `~/Tools`配下にインストール
+- _MSYS2_ : `D:`直下にインストール(それ以外だと何か問題があったはず)
+
+MSYS2インストール後に実行
+
 - _TODO.TXT Command Line Interface_
 
          curl -L https://github.com/ginatrapani/todo.txt-cli/releases/download/v2.10/todo.txt_cli-2.10.tar.gz | tar zx -C ~/Tools/
@@ -94,6 +100,7 @@ Caution:
         unzip -d ~/Tools/seq2gif /tmp/seq2gif-windows-0.10.3.zip
 
 - _peco_ : TODO 後で書く
+
 
 #### Rare, Deprecated
 
@@ -576,13 +583,13 @@ ShellCheckをインストール
             C:\Users\admin\AppData\Roaming\Microsoft\Templates
             C:\Users\admin\AppData\Roaming\Microsoft\Templates\Document Themes
 
-- /d/admin配下のGithub管理してないもの
+- `/d/admin`配下のGithub管理してないもの
     - Documents
     - memolist.wiki
         - local
     - scripts
         - local
-- $HOMEフォルダ配下のGitHub管理してないもの
+- $HOMEフォルダ(`/c/Users/admin`)配下のGitHub管理してないもの
     - hoge.local
 
 ### 出るときにやること
