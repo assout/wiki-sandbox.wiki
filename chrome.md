@@ -28,6 +28,7 @@ Categories: []
 - _Postman_
 - _Save to Pocket_
 - _Session Buddy_
+- _Stylish_
 - _Wiki Search for GitHub_
 - _ZenHub_ : 試験運用中
 - _ato-ichinen_
@@ -59,6 +60,7 @@ Categories: []
 1. _Markdown Linker_
 1. _Wiki Search for GitHub_
 1. _Github Toc_
+1. _Stylish_
 1. _Disable Extensions Temporarily_
 
 ### Unused
