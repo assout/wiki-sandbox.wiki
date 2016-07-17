@@ -80,5 +80,5 @@ Refs: [stationery](stationery)
 
 ## References
 
-[document-format-rules](document-format-rules.md)
+[document-format-rules](document-format-rules)
 

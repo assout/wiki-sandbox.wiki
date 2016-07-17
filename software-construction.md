@@ -8,7 +8,7 @@ Categories: []
 
 ## Prelude
 
-- Software testingについては <2015-08-17-software-testing.md>
+- Software testingについては [software-testing](software-testing)
 
 ## Process - ソフトウェア開発プロセス
 

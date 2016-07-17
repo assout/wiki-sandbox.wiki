@@ -8,7 +8,7 @@ Categories: []
 
 ## Prelude
 
-技術英語は <2014-12-18-software-construction.md>
+技術英語は [software-construction](software-construction)
 
 ## Notes
 
