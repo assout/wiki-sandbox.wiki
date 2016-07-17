@@ -67,7 +67,7 @@ Categories: []
 - サブペインは「メモ欄」or「タイムトラック欄」 -> どっちにするか保留中
 - メモは無理して漢字つかわない。ひらがなのほうが早い
 
-Refs: <stationery>
+Refs: [stationery](stationery)
 
 ### Study note
 
