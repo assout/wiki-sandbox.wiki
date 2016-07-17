@@ -21,7 +21,7 @@ Categories: []
 
 ### Refs.
 
-- <2014-11-25-create-note-rules.md>
+- [create-note-rules](create-note-rules.md)
 
 ## Ballpoint pen
 
