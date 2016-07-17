@@ -505,7 +505,7 @@ Refs:. [Searching code - User Documentation](https://help.github.com/articles/se
 
 ## GitLab
 
-Refs: <2015-08-10-docker.md #GitLab>
+Refs: [docker#GitLab](docker#GitLab)
 
 リポジトリ取得
 

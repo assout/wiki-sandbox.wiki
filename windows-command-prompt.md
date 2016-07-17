@@ -37,12 +37,12 @@ Categories: []
 - _C/Migemo for Windows_              : For vim-migemo : [C/Migemo KaoriYa](http://www.kaoriya.net/software/cmigemo/)
 - _Cabal_                             : For ShellCheck
 - _Ctrl2cap_                          : キーボード配置変更(Caps LockをCtrlにする) : [Ctrl2cap](https://technet.microsoft.com/ja-jp/sysinternals/bb897578.aspx)
-- _Eclipse_                           : Refs: <2014-09-09-eclipse.md>
+- _Eclipse_                           : Refs: [eclipse](eclipse)
 - _Everything Command-line Interface_ : [Downloads](http://www.voidtools.com/downloads/)
 - _Everything Search Engine_          : [Everything Search Engine](http://www.voidtools.com/)
 - _GCViewer_                          : [Releases ・ chewiebug/GCViewer ・ GitHub](https://github.com/chewiebug/GCViewer/releases)
 - _GHC_                               : For Cabal
-- _Google Chrome_                     : Refs: <2014-11-13-chrome.md>
+- _Google Chrome_                     : Refs: [chrome](chrome)
 - _Java Decompiler (JD-GUI)_
 - _MSYS2_                             : <http://sourceforge.net/p/msys2/wiki/MSYS2%20installation/>, <http://sourceforge.net/projects/msys2/files/Base/x86_64/>
 - _Microsoft Lync_
@@ -54,7 +54,7 @@ Categories: []
 - _ShellCheck_
 - _TODO.TXT Command Line Interface_   : [GitHub - ginatrapani/todo.txt-cli: A simple and extensible shell script for managing your todo.txt file.](https://github.com/ginatrapani/todo.txt-cli)
 - _Tar for Windows_                   : For unarchive msys2 install file : <http://gnuwin32.sourceforge.net/packages/gtar.htm>
-- _Vim(kaoriya)_                      : Refs: <2014-09-30-vim.md> : [Vim ; KaoriYa](http://www.kaoriya.net/software/vim/)
+- _Vim(kaoriya)_                      : Refs: [vim](vim) : [Vim ; KaoriYa](http://www.kaoriya.net/software/vim/)
 - _WinMerge_                          : 基本vimdiff使うがexcelの差分とか見れたはず
 - _WinSCP_                            : Free SFTP, SCP and FTP client for Windows
 - _WinShot_
@@ -71,7 +71,7 @@ Categories: []
 Caution:
 
 - Excelアドインは Refs: [microsoft-exel](microsoft-excel)
-- MSYS2内で利用するものは Refs: [MSYS2](#user-content-msys2)
+- MSYS2内で利用するものは Refs: [#MSYS2](#user-content-msys2)
 
 #### Installing
 
@@ -602,7 +602,7 @@ ShellCheckをインストール
 - [Ctrl2cap] での設定を戻す `ctrl2cap /uninstall`
 - IMEの設定を戻す
 - レジストリの設定を戻す
-    - Edit with GVim -> Refs: <2014-09-30-vim.md #その他>
+    - Edit with GVim -> Refs: [vim#その他](vim#その他)
 - メールファイルをバックアップ TODO: 手順
 - 以下の「場所」を標準に戻す
     - Desktop

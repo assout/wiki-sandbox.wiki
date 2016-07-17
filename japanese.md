@@ -8,7 +8,7 @@ Categories: []
 
 ## Synonym - 類義語
 
-Refs: <2015-08-18-english.md> も合わせて参照
+Refs: [english](english) も合わせて参照
 
 - 保障/保証
 

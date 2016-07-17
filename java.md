@@ -8,7 +8,7 @@ Categories: []
 
 ## Prelude
 
-- CDI/Weld : Refs: <2015-08-02-cdi-weld.md>
+- CDI/Weld : Refs: [cdi-weld](cdi-weld)
 
 ## Java SE
 

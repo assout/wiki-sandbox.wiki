@@ -8,11 +8,11 @@ Categories: []
 
 ## Prelude
 
-- Bash     : Refs: <2014-09-09-linux.md>
-- Java     : Refs: <2014-12-10-java.md>
-- Markdown : Refs: <2015-01-27-markdown.md>
-- Ruby     : Refs: <2015-08-16-ruby.md>
-- UML      : Refs: <2015-01-27-uml.md>
+- Bash     : Refs: [linux-shell-script](linux-shell-script)
+- Java     : Refs: [java](java)
+- Markdown : Refs: [markdown](markdown)
+- Ruby     : Refs: [ruby](ruby)
+- UML      : Refs: [uml](uml)
 
 ## Languages
 

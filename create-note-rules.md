@@ -67,11 +67,11 @@ Categories: []
 - サブペインは「メモ欄」or「タイムトラック欄」 -> どっちにするか保留中
 - メモは無理して漢字つかわない。ひらがなのほうが早い
 
-Refs: <2015-09-28-stationery.md>
+Refs: [stationery](stationery)
 
 ### Study note
 
-Refs: <2015-09-28-stationery.md>
+Refs: [stationery](stationery)
 
 ### PC memo
 
@@ -80,5 +80,5 @@ Refs: <2015-09-28-stationery.md>
 
 ## References
 
-<2014-10-30-document-format-rules.md>
+[document-format-rules](document-format-rules.md)
 

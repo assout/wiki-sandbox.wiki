@@ -1144,7 +1144,7 @@ Refs: [shell のショートカットキー適当にまとめてみた。 Lonely
         mv -- -c foo
         mv ./-c foo
 
-- 複数行の置換はPerl使うのがいちばん楽そう Refs: <2015-10-01-languages.md>
+- 複数行の置換はPerl使うのがいちばん楽そう Refs: [languages](languages)
 
 - ミリ秒単位で時刻を表示する Refs: [dateコマンドでミリ秒まで出す２ - 揮発性のメモ](http://d.hatena.ne.jp/iww/20131214/dash)
 

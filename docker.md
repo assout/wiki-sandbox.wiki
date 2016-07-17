@@ -150,7 +150,7 @@ Refs: [sameersbn/docker-gitlab · GitHub](https://github.com/sameersbn/docker-gi
 
 Caution. 起動できない場合メモリ不足が怪しい!
 
-Refs: <2015-02-02-git.md #GitLab>
+Refs: [git#GitLab](git#GitLab)
 
 ## TODOs
 
