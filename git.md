@@ -462,7 +462,7 @@ Categories: []
 
         git rebase --onto master(正しい派生元) develop(誤った派生元) topic(適用先ブランチ)
 
-    Refs: [git rebase --onto で派生元ブランチの変更 - northaven](http://yamayo.github.io/blog/2013/12/01/git-rebase-onto/)
+    Refs: [git rebase \-\-onto で派生元ブランチの変更 - northaven](http://yamayo.github.io/blog/2013/12/01/git-rebase-onto/)
 
 ## Configuration
 
