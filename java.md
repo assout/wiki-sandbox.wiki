@@ -209,6 +209,18 @@ Refs: [javac - Java プログラミング言語コンパイラ](http://docs.orac
         mvn -P dev
         mvn -P dev,test
 
+- pomファイルで使用できる変数
+
+        ${project.groupId}
+        ${project.version}
+        ${project.build.sourceDirectory}
+
+        project.basedir: The directory that the current project resides in.
+        project.baseUri: The directory that the current project resides in, represented as an URI. Since Maven 2.1.0
+        maven.build.timestamp: The timestamp that denotes the start of the build. Since Maven 2.1.0-M1
+
+    Refs: [Maven – Introduction to the POM](http://maven.apache.org/guides/introduction/introduction-to-the-pom.html)
+
 ### Phase
 
 mvnコマンドの引数に渡す、行いたいことを"Phase"という。(e.g. clean, validate, compile)

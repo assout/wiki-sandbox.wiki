@@ -206,6 +206,18 @@ Categories: []
 - SUM関数とSUBTOTAL関数の使い分け
     - SUBTOTAL関数はサマリ以外の集計も可能
     - SUBTOTAL関数は非表示セルは集計対象外
+- 記号を点数換算する。Refs: [エクセルの表で◎○△×などを点数換算する - その他MS Office 解決済 | 教えて！goo](http://oshiete.goo.ne.jp/qa/6705314.html)
+
+        // "○"=2点、"△"=1点、"×"=0点の場合
+        =COUNTIF(AO55:AR55,"○")*2+COUNTIF(AO55:AR55,"△")
+        // 記号以外の文字が含まれる場合はワイルドカードを使用できる
+        =COUNTIF(AO55:AR55,"*○*")*2+COUNTIF(AO55:AR55,"*△*")
+
+- 重複行番号を表示する。Refs: [エクセルの重複データを確認する（応用編） | STUDY387](http://study387.com/excel-check-duplication-2/)
+
+        // カレント行より上の範囲で重複する行番号を表示する
+        =IFERROR(MATCH(N21,N$19:N20,)+19,"")
+        // ※カレント行が21で20行目からデータが始まってる場合
 
 ## Rules
 

@@ -70,7 +70,7 @@ Categories: []
 
 Caution:
 
-- Excelアドインは Refs: [microsoft-exel](microsoft-excel)
+- Excelアドインは Refs: [microsoft-excel](microsoft-excel)
 - MSYS2内で利用するものは Refs: [#MSYS2](#user-content-msys2)
 
 #### Installing

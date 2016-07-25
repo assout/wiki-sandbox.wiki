@@ -25,6 +25,12 @@ Categories: []
 
     Refs: [Gitで部分的にコミットする方法 - Qiita](http://qiita.com/miyohide/items/79ab0ff3b3852289a6be)
 
+- 変更のみ追加する(新規追加はしない)
+
+        git add -u
+
+    Refs: [git add -A と git add . と git add -u の違い - nekovaの日記](http://nekova.hatenablog.com/entry/2013/02/20/013909)
+
 ### commit - コミットする
 
 - 簡易コメントでコミット
