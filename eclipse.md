@@ -331,6 +331,14 @@ Ctrl+Shift+Dでクイック辞書検索
 
         Ctrl + Shift + c
 
+- 複数行のコメントアウト(xml も OK) :
+
+        Ctrl + Shift + /
+
+- 複数行のコメントアウト解除(xml も OK) :
+
+        Ctrl + Shift + \
+
 - References in Workspace - ワークスペース内を検索
 
         Ctrl + Shift + g
