@@ -257,6 +257,7 @@ Refs: [Vimを使う上でのIME(日本語入力)の取り扱い with AutoHotKey]
     mingw-w64-x86_64-ruby \
     patch \
     patchutils \
+    pcre \
     p7zip \
     procps \
     python \

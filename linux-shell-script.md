@@ -388,7 +388,8 @@ Important:
         cat config.xml  | sed -e 's?/threads>?\0\n\t\t<limit>10</limit>?g'
 
     - Refs: [sed テキストの置換,正規表現のメタ文字や後方参照の方法など](http://bi.biopapyrus.net/linux/sed.html)
-- 改行を含めて置換する
+
+- 改行を含めて置換する(TODO: できなくないか？)
 
         sed -e 's/hoge/hoge\nhage/g'
 

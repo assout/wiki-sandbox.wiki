@@ -27,13 +27,17 @@ Categories: []
 ## Excel で作る場合
 
 アウトラインがわかりやすいように以下の構成とする
-markdown と互換性を持たせとく(途中で切り替えたりしやすいように)
+markdown と互換性を持たせとくのはやめる。(Excelとしてみた時に見づらいため)
 
-A1 シートタイトル
-A列 ## 章
-A列 ### 節
+A1 : シートタイトル
+B列: 空行
+A列: 1. 章名
+A列:   1.1. 節名
 
-章題、節第、項題は下線を引く -> TODO: めんどくさい
+節以降もA列内でインデントする。
+
+- インデント、章番号の作成は、RelaxToolsのRelaxWord機能を使う。(Refs: [microsoft-excel](microsoft-excel))
+- 章題、節第、項題は下線を引く -> TODO: めんどくさい
 
 ## References
 

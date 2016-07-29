@@ -31,6 +31,10 @@ Categories: []
 
     Refs: [git add -A と git add . と git add -u の違い - nekovaの日記](http://nekova.hatenablog.com/entry/2013/02/20/013909)
 
+- 無視されるファイルを強制的にインデックスに追加する
+
+        git add -f
+
 ### commit - コミットする
 
 - 簡易コメントでコミット
