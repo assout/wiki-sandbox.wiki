@@ -1,8 +1,8 @@
 # Linux / Shell script
 
 Date: 2014-09-09 13:34
-Tags: []
-Categories: []
+Tags:[]
+Categories:[]
 
 ---
 
@@ -10,7 +10,7 @@ Categories: []
 
 ### Grammar - 文法
 
-- Shebang - シバン(グ)
+- Shebang - シバン（グ）
 
         #!/bin/sh
         #!/bin/bash
@@ -71,7 +71,7 @@ Categories: []
 
         for (( i=0; i<10; i++ ))
 
-- while文ワンライナー(無限ループとか) :
+- while文ワンライナー(無限ループとか） :
 
         while true ; do ls ; sleep 2; done
 
@@ -112,7 +112,7 @@ Categories: []
 
             [ -f /usr/sbin/sendmail ] || exit 0
 
-- 三項演算子(条件演算子)
+- 三項演算子（条件演算子）
 
         [ -f $file ]  && success $file || failure $file
 
@@ -149,11 +149,11 @@ Categories: []
     - 最長前置パターンの削除 : `${var##word}`
         - e.g. ファイル名を取得 : `${var##*/}`
 - 置換
-    - 一致パターンの置換(最初のマッチのみ) : `${var/pattern/str}`
-    - 一致パターンの置換(すべてのマッチ)   : `${var//pattern/str}`
+    - 一致パターンの置換（最初のマッチのみ） : `${var/pattern/str}`
+    - 一致パターンの置換（すべてのマッチ）   : `${var//pattern/str}`
 - 切り出す
     - 文字列の切り出し           : `${var:offset}`
-    - 文字列の切り出し(長さ指定) : `${var:offset:length}`
+    - 文字列の切り出し（長さ指定） : `${var:offset:length}`
 - その他
     - 文字列長の取得 : `${#var}`
     - 変数名を表示   : `${!prefix*}`
@@ -219,7 +219,7 @@ Refs: [Can ${var} parameter expansion expressions be nested in bash? - Stack Ove
         piyo
         EOS
 
-- 簡易ヒアドキュメント？ (ぐぐっても出てこない。`tldr bc`でみつけた)
+- 簡易ヒアドキュメント？　(ぐぐっても出てこない。`tldr bc`でみつけた）
 
         cat <<< abc
         bc <<< "1 + 2"
@@ -232,14 +232,14 @@ Refs: [Can ${var} parameter expansion expressions be nested in bash? - Stack Ove
 
     Refs: [shellのデバッグ方法(1279) teratail](https://teratail.com/questions/1279)
 
-### Style Guide - スタイルガイド(コーディング基準)
+### Style Guide - スタイルガイド（コーディング基準）
 
 Refs: [Shell Style Guide](https://google.github.io/styleguide/shell.xml)
 
 Rules
 
 - Naming Conventions - 命名規則
-    - Source Filenames - ファイル名: Lowercase
+    - Source Filenames - ファイル名： Lowercase
 
 ### Refs.
 
@@ -249,8 +249,8 @@ Rules
 
 ### Kind - 種類
 
-- BRE (基本正規表現) メタ文字セット
-- ERE (拡張正規表現) メタ文字セット
+- BRE (基本正規表現） メタ文字セット
+- ERE (拡張正規表現） メタ文字セット
     - サブセット
         - AWKのサブセット
     - スーパーセット
@@ -265,8 +265,8 @@ Rules
 | ed             | BREメタ文字セット          |
 | egrep          | EREメタ文字セット          |
 | ex             | BREメタ文字セット          |
-| grep('-E'なし) | BREメタ文字セット          |
-| grep('-E'あり) | EREメタ文字セット          |
+| grep('-E'なし） | BREメタ文字セット          |
+| grep('-E'あり） | EREメタ文字セット          |
 | more           | BREメタ文字セット          |
 | sed            | BREメタ文字セット          |
 | vi             | BREメタ文字セット          |
@@ -286,7 +286,7 @@ Important:
 
             grep -oP 'bbb[\s\S]*?ddd' test.txt
 
-- 肯定否定先読み戻り読み Refs: [正規表現(肯定先読み、否定先読み、肯定戻り読み、否定戻り読み) - satosystemsの日記](http://d.hatena.ne.jp/satosystems/20100519/1274237784)
+- 肯定否定先読み戻り読みRefs: [正規表現(肯定先読み、否定先読み、肯定戻り読み、否定戻り読み) - satosystemsの日記](http://d.hatena.ne.jp/satosystems/20100519/1274237784)
     - 肯定先読み - (?=regex)
 
             # "Windows 2000" の "Windows" には一致するが、"Windows 3.1" の "Windows" には一致しない。
@@ -339,7 +339,7 @@ Important:
 
         grep -I
 
-- Perl Regexオプション使う(Note: もう正規表現はこれ限定にしてもよいかも)
+- Perl Regexオプション使う（Note: もう正規表現はこれ限定にしてもよいかも）
 
         grep -P pattern target
 
@@ -377,7 +377,7 @@ Important:
 
 ### Sed
 
-- 標準出力せず直接ファイルを置換する(GNU sed限定)
+- 標準出力せず直接ファイルを置換する（GNU sed限定）
 
         sed -i "s/うっおとしい/うっとおしい/g" kujo.csv
 
@@ -389,7 +389,7 @@ Important:
 
     - Refs: [sed テキストの置換,正規表現のメタ文字や後方参照の方法など](http://bi.biopapyrus.net/linux/sed.html)
 
-- 改行を含めて置換する(TODO: できなくないか？)
+- 改行を含めて置換する（TODO: できなくないか？　)
 
         sed -e 's/hoge/hoge\nhage/g'
 
@@ -516,7 +516,7 @@ Important:
             tar tvfj foo.tar.bz2
 
 - tar.xz (tar + xz) :
-    - 解凍(Note: Required tar 1.22)
+    - 解凍（Note: Required tar 1.22)
 
             tar Jxvf foo.tar.xz
 
@@ -564,7 +564,7 @@ Refs: [DigiLoog » Linuxの各圧縮コマンド実行速度と圧縮率を測�
     - top
     - vmstat
 
-- sar - システム情報取得(ファイルから) :
+- sar - システム情報取得（ファイルから） :
 
         sar -f /var/log/sa/sa18
 
@@ -620,7 +620,7 @@ Refs: [DigiLoog » Linuxの各圧縮コマンド実行速度と圧縮率を測�
 
             -s
 
-- `find` - 検索:
+- `find` - 検索：
 
         find パス -name "name"
 
@@ -632,7 +632,7 @@ Refs: [DigiLoog » Linuxの各圧縮コマンド実行速度と圧縮率を測�
 
         - `-not`
 
-            find -name "include" -not -path "*exclude*"
+            find -name "include" -not -パス "*exclude*"
 
     - ファイルの最終更新日が3日より前のファイルを検索する
 
@@ -677,7 +677,7 @@ Refs: [DigiLoog » Linuxの各圧縮コマンド実行速度と圧縮率を測�
         less +F file
         tail -f file
 
-    \* less の場合、監視中にCtrl + c でファイル全体を参照できる。そこからF入力で監視再開できる。便利。
+    \* lessの場合、監視中にCtrl + cでファイル全体を参照できる。そこからF入力で監視再開できる。便利。
 
     - tailで複数ファイルを監視できる
 
@@ -688,7 +688,7 @@ Refs: [DigiLoog » Linuxの各圧縮コマンド実行速度と圧縮率を測�
         less -S hoge
         <pre># or lessで起動後-S</pre>
 
-- ln - (シンボリック)リンクを貼る
+- ln - (シンボリック）リンクを貼る
         - シンボリックリンク
 
                 ln -s source [dest]
@@ -706,7 +706,7 @@ Refs: [DigiLoog » Linuxの各圧縮コマンド実行速度と圧縮率を測�
 
             ls -p
 
-- lsof - プロセスが使用しているファイルを調べる Refs: [lsofの使い方 - プロセスが使用中のファイルを調べる - うまいぼうぶろぐ](http://hogem.hatenablog.com/entry/20070223/1172221315)
+- lsof - プロセスが使用しているファイルを調べるRefs: [lsofの使い方 - プロセスが使用中のファイルを調べる - うまいぼうぶろぐ](http://hogem.hatenablog.com/entry/20070223/1172221315)
     - プロセスID指定
 
             lsof -p 12345
@@ -718,7 +718,7 @@ Refs: [DigiLoog » Linuxの各圧縮コマンド実行速度と圧縮率を測�
 
             man -k hoge
 
-- nkf - 文字コード変換 Refs: [文字コード変換コマンドの nkfの使い方と実例をまとめました。 - それマグで！](http://takuya-1st.hatenablog.jp/entry/20100511/1273585953)
+- nkf - 文字コード変換Refs: [文字コード変換コマンドの nkfの使い方と実例をまとめました。 - それマグで！](http://takuya-1st.hatenablog.jp/entry/20100511/1273585953)
     - 文字コード確認
 
             nkf -g filename
@@ -757,7 +757,7 @@ Refs: [DigiLoog » Linuxの各圧縮コマンド実行速度と圧縮率を測�
         nohup ./hoge.sh &
 
 - paste - 各ファイルの行を結合する
-    - 一度にひとつのファイルを貼り付ける(行列入れ替えとかに使える)
+    - 一度にひとつのファイルを貼り付ける（行列入れ替えとかに使える）
 
             paste -s foo.txt bar.txt
 
@@ -773,7 +773,7 @@ Refs: [DigiLoog » Linuxの各圧縮コマンド実行速度と圧縮率を測�
 
             pgrep -fl fooProc
 
-    - 最近のバージョンでは以下の通り(pgrep from procps-ng)
+    - 最近のバージョンでは以下の通り（pgrep from procps-ng)
         - プロセス名表示
 
                 pgrep -fl fooProc
@@ -825,7 +825,7 @@ Refs: [DigiLoog » Linuxの各圧縮コマンド実行速度と圧縮率を測�
 
             ulimit -n 1024
 
-    - ユーザー1人が起動できるプロセス数を最大N個に制限する(スレッド数も!)
+    - ユーザー1人が起動できるプロセス数を最大N個に制限する（スレッド数も！)
 
             ulimit -u 1024
 
@@ -862,7 +862,7 @@ Refs: [DigiLoog » Linuxの各圧縮コマンド実行速度と圧縮率を測�
 
 ### Seldom used commands
 
-- bc - 複雑な計算する(電卓として使う) :
+- bc - 複雑な計算する（電卓として使う） :
 
         bc
         echo 1 + 2 | bc
@@ -894,7 +894,7 @@ Refs: [DigiLoog » Linuxの各圧縮コマンド実行速度と圧縮率を測�
 
         nl [options...]
 
-- rename - ファイル名の一括変更(リネーム・一括置換) :
+- rename - ファイル名の一括変更（リネーム・一括置換） :
 
         rename from to file...
 
@@ -922,7 +922,7 @@ Refs: [DigiLoog » Linuxの各圧縮コマンド実行速度と圧縮率を測�
 
         w
 
-- yes - kill されるまで文字列を繰り返して出力する :
+- yes - killされるまで文字列を繰り返して出力する :
 
         yes [string...]
 
@@ -958,7 +958,7 @@ Refs: [DigiLoog » Linuxの各圧縮コマンド実行速度と圧縮率を測�
         egrep "# [a-z]" *.md | sed -e 's/\(#\+ \)\(.\)/\1\U\2/'
         egrep -l "# [a-z]" *.md | xargs sed -i -e 's/\(#\+ \)\(.\)/\1\U\2/'
 
-- mv した先に cd (前のコマンドの引数を指定)
+- mvした先にcd (前のコマンドの引数を指定）
 
         mv foo.file barDir/
         cd $_
@@ -979,7 +979,7 @@ Refs: [DigiLoog » Linuxの各圧縮コマンド実行速度と圧縮率を測�
 
         find . -name '*.deb' | xargs -n1 dirname
 
-- 複数ファイルの拡張子を一括変更(renameコマンド使わない場合)
+- 複数ファイルの拡張子を一括変更（renameコマンド使わない場合）
 
         for filename in *.dmp; do mv $fliename ${filename%.dmp}.sql; done
 
@@ -1000,7 +1000,7 @@ Refs: [DigiLoog » Linuxの各圧縮コマンド実行速度と圧縮率を測�
 
                 here="$(cd "$(dirname "${BASH_SOURCE:-$0}")"; pwd)"
 
-- 4ファイル以上間のdiffを取る(3ファイルはdiff3コマンドが使えそう) TODO: もっといいやり方ないか
+- 4ファイル以上間のdiffを取る（3ファイルはdiff3コマンドが使えそう） TODO: もっといいやり方ないか
 
         for i in `find -name operation.sh` ; do echo $i; diff $(find -name operation.sh | head -1) $i ; done
 
@@ -1012,7 +1012,7 @@ Refs: [DigiLoog » Linuxの各圧縮コマンド実行速度と圧縮率を測�
             echo "not exists"
         fi
 
-- カレントディレクトリ内のディレクトリをすべてzipする(\* Caution: これだけだとディレクトリ以外も対象となる)
+- カレントディレクトリ内のディレクトリをすべてzipする（\* Caution: これだけだとディレクトリ以外も対象となる）
 
         for t in `ls`; do zip -r ${t}{. zip,} ; done
         # サブディレクトリをすべて
@@ -1022,63 +1022,63 @@ Refs: [DigiLoog » Linuxの各圧縮コマンド実行速度と圧縮率を測�
 
 Refs: [shell のショートカットキー適当にまとめてみた。 Lonely Mobiler](http://loumo.jp/wp/archive/20120305090532/)
 
-- 行頭へ移動:
+- 行頭へ移動：
 
         ctrl+a
 
-- 行末へ移動:
+- 行末へ移動：
 
         ctrl+e
 
-- 一文字後に移動:
+- 一文字後に移動：
 
         ctrl+f
 
-- 一文字前に移動:
+- 一文字前に移動：
 
         ctrl+b
 
-- 一単語後に移動:
+- 一単語後に移動：
 
         Alt(Meta)+f
 
-- 一単語前に移動:
+- 一単語前に移動：
 
         Alt(Meta)+b
 
-- ヒストリー(戻る) :
+- ヒストリー(戻る） :
 
         ctrl+p
 
-- ヒストリー(進む) :
+- ヒストリー(進む） :
 
         ctrl+n
 
-- 一文字削除(Backspace) :
+- 一文字削除（Backspace) :
 
         ctrl+h
 
-- 一文字削除(Delete) :
+- 一文字削除（Delete) :
 
         ctrl+d
 
-- 一単語削除(Backspace)(パス区切り文字を単語扱いする) :
+- 一単語削除（Backspace)(パス区切り文字を単語扱いする） :
 
         alt+backspace (alt+ctrl+h)
 
-- 一単語削除(Backspace)(パス区切り文字は単語扱いしない) :
+- 一単語削除（Backspace)(パス区切り文字は単語扱いしない） :
 
         ctrl+w
 
-- 一単語削除(Delete) :
+- 一単語削除（Delete) :
 
         Alt(Meta) + d
 
-- 行頭まで削除:
+- 行頭まで削除：
 
         ctrl+u
 
-- 行末まで削除:
+- 行末まで削除：
 
         ctrl+k
 
@@ -1086,7 +1086,7 @@ Refs: [shell のショートカットキー適当にまとめてみた。 Lonely
 
         ctrl+y
 
-- クリア:
+- クリア：
 
         ctrl+l
 
@@ -1096,7 +1096,7 @@ Refs: [shell のショートカットキー適当にまとめてみた。 Lonely
         ctrl+m
         ctrl+o -> これは使わない。 vim で history back 。
 
-- Tab(補完):
+- Tab(補完）:
 
         ctrl+i
 
@@ -1145,14 +1145,14 @@ Refs: [shell のショートカットキー適当にまとめてみた。 Lonely
         mv -- -c foo
         mv ./-c foo
 
-- 複数行の置換はPerl使うのがいちばん楽そう Refs: [languages](languages)
+- 複数行の置換はPerl使うのがいちばん楽そうRefs: [languages](languages)
 
-- ミリ秒単位で時刻を表示する Refs: [dateコマンドでミリ秒まで出す２ - 揮発性のメモ](http://d.hatena.ne.jp/iww/20131214/dash)
+- ミリ秒単位で時刻を表示するRefs: [dateコマンドでミリ秒まで出す２ - 揮発性のメモ](http://d.hatena.ne.jp/iww/20131214/dash)
 
         date +'%Y-%m-%d %H:%M:%S.%3N'
         echo  $(date +%c) $(printf '%03d' $(expr `date +%N` / 1000000))
 
-- `Ctrl + s`でキー入力受け付けられなくなる。(操作できなくなる)
+- `Ctrl + s`でキー入力受け付けられなくなる。(操作できなくなる）
     Ctrl + qで解除
     Refs: [「Ctrl」＋「S」でキー入力が受け付けられなくなる - ITmedia エンタープライズ](http://www.itmedia.co.jp/help/tips/linux/l0612.html)
 
@@ -1164,7 +1164,7 @@ Refs: [shell のショートカットキー適当にまとめてみた。 Lonely
 
         /dev/null
 
-- 標準(エラー)出力デバイス
+- 標準（エラー)出力デバイス
 
         /dev/stdout
         /dev/stderr
