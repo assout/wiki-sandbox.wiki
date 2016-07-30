@@ -375,6 +375,23 @@ Important:
         -A, --after-context=NUM   print NUM lines of trailing context
         -C, --context=NUM         print NUM lines of output context
 
+- 複数行を対象とする
+    - pcregrepを使う(推奨)
+
+            pcregrep -M 'bbb[\s\S]*?ddd' test.txt
+
+    - 通常のgrepでやる(Caution: 結果の行番号が表示できない)
+
+            grep -Pzo 'Date.*\nTags' rest.md
+
+- `.(ドット)`を改行にもマッチさせる
+
+        (?s)
+        // e.g.
+        grep -Pzo "(?s)^(\s*)\N*main.*?{.*?^\1}" *.c
+
+    [linux - Regex (grep) for multi-line search needed - Stack Overflow](http://stackoverflow.com/questions/3717772/regex-grep-for-multi-line-search-needed/7167115)
+
 ### Sed
 
 - 標準出力せず直接ファイルを置換する（GNU sed限定）
