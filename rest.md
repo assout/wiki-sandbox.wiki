@@ -30,3 +30,8 @@ PUTは冪等であるべき。
 
     PUT http://hoge/user/{userId}
     POST http://hoge/user/
+
+## ガイドライン
+
+Refs: [APIを設計する前に読みたいガイドラインまとめ | NTT Communications Developer Portal](https://developer.ntt.com/ja/blog/522676d0-7336-4139-b70a-ec6059e10cf3)
+

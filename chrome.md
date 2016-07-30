@@ -10,7 +10,6 @@ Categories: []
 
 ### List
 
-- _Add to Wunderlist_
 - _AutoPagerize_
 - _Defenestrate_
 - _Disable Extensions Temporarily_
@@ -27,8 +26,10 @@ Categories: []
 - _PlantUML Viewer_
 - _Postman_
 - _Save to Pocket_
+- _Scrum for Trello_
 - _Session Buddy_
 - _Stylish_
+- _Web Cliper for Trello_
 - _Wiki Search for GitHub_
 - _ZenHub_ : 試験運用中
 - _ato-ichinen_
@@ -38,12 +39,12 @@ Categories: []
 - _jsshell_
 - _textlint_
 - _μBlock Origin_
+- _カラフル英語品詞分類_
 
 ### Display order
 
 1. _Save to Pocket_
-1. _Add to Wunderlist_
-1. _LastPass_
+1. _Web Cliper for Trello_
 1. _Session Buddy_
 1. _Instant Translate_
 1. _IE Tab_
@@ -61,6 +62,9 @@ Categories: []
 1. _Wiki Search for GitHub_
 1. _Github Toc_
 1. _Stylish_
+1. _カラフル英語品詞分類_
+1. _LastPass_
+1. _Scrum for Trello_
 1. _Disable Extensions Temporarily_
 
 ### Unused
