@@ -305,6 +305,20 @@ Refs: [CRC(Class Responsibility Collaborator)モデルの概要](https://www.ogi
 
 Refs: [parallel と concurrent、並列と並行の違い - 本当は怖い情報科学](http://freak-da.hatenablog.com/entry/20100915/p1)
 
+## Log
+
+- INFOログから書いてく
+
+    Refs: [良いデバッグログはプロジェクトの資産である // Speaker Deck](https://speakerdeck.com/yhara/liang-idebatuguroguhapuroziekutofalsezi-chan-dearu)
+
+- エラーメッセージは2W1Hで書く。
+
+        what => 'What happened?',
+        why  => 'Why did this happen?',
+        how  => 'How can we support this?',
+
+    Refs: [エラーメッセージは 2W1H がいいんじゃないか - @bayashi Diary](https://bayashi.net/diary/2016/0719)
+
 ## Refs
 
 - [雑把の UI アーキテクチャー史(MVCからMVVMへ) プログラマーズ雑記帳](http://yohshiy.blog.fc2.com/blog-entry-215.html)

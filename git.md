@@ -512,6 +512,11 @@ Refs:. [Searching code - User Documentation](https://help.github.com/articles/se
     - [Git - プロキシの指定方法 - Qiita](http://qiita.com/tunepolo/items/296c2639e0b750de41c6)
 - Pull Request送信後に修正があった場合の作法について
     Refs: [Pull Request送信後に修正があった場合の作法について - QA@IT](http://qa.atmarkit.co.jp/q/2894)
+- wikiからファイルへリンク
+
+        [I'm a relative reference to a repository file](../blob/master/LICENSE)
+
+    Refs: [Markdown Cheatsheet · adam-p/markdown-here Wiki · GitHub](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet#links)
 
 ## GitLab
 
