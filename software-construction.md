@@ -205,6 +205,7 @@ Refs:
 
 - [Gitのコミットメッセージの書き方 - Qiita](http://qiita.com/itosho/items/9565c6ad2ffc24c09364)
 - [Subversion - コミットメッセージの作法 - Qiita](http://qiita.com/suin/items/b3619ddaa176fef519cb)
+- [awesome-commit-english/README.md at master · azu/awesome-commit-english · GitHub](https://github.com/azu/awesome-commit-english/blob/master/README.md)
 - [vcs - オレオレコミットメッセージの生煮え書き方 - Qiita](http://qiita.com/yshr04hrk/items/39e54334b98f43544f22)
 
 #### Format
