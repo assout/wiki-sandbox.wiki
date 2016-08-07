@@ -1,4 +1,4 @@
-# Oracle Database
+# Oracle database
 
 Date: 2014-11-27 10:42
 Tags: []
@@ -50,6 +50,7 @@ Categories: []
 - Backspace :
 
         Ctrl-Backspace
+
 - インポート :
 
         imp user/pass@sid file=data.dmp
@@ -57,8 +58,4 @@ Categories: []
     - ユーザ指定 :
 
             imp user/pass@sid file=data.dmp fromuser=tanaka touser=sato
-
-- テーブル作成 :
-
-        create table table_name (item_name1 varchar(10),item_name2 varchar(20))
 

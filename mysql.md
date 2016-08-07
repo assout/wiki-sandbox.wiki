@@ -28,11 +28,6 @@ Categories: []
 
         SHOW COLUMNS FROM テーブル名
 
-- テーブル作成
-
-        CREATE TABLE db_name.tbl_name
-            (id int, name varchar(20), ...);
-
 - バージョン確認
 
         mysql> select version();
