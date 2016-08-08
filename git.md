@@ -126,6 +126,12 @@ Categories: []
 
         git checkout -b alternate master
 
+    - 別のブランチで作業してしまい、途中でブランチ作成する場合
+
+            git checkout -b working
+
+        Refs: [ブランチを作り忘れた時 - Qiita](http://qiita.com/kkabetani/items/edc69a806095e4fc489c)
+
 - リモートのブランチをcheckoutする
 
         git checkout -b new-feature origin/new-feature

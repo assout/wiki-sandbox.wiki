@@ -221,6 +221,14 @@ Refs: [javac - Java プログラミング言語コンパイラ](http://docs.orac
 
     Refs: [Maven – Introduction to the POM](http://maven.apache.org/guides/introduction/introduction-to-the-pom.html)
 
+- クイックスタートアーキタイプ
+
+        mvn archetype:generate \
+           -DarchetypeArtifactId=maven-archetype-quickstart \
+           -DinteractiveMode=false \
+           -DgroupId=sandbox \
+           -DartifactId=hoge
+
 ### Phase
 
 mvnコマンドの引数に渡す、行いたいことを"Phase"という。(e.g. clean, validate, compile)
