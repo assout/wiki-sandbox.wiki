@@ -16,6 +16,10 @@ Categories: []
 
         \d
 
+- テーブル定義参照
+
+        \d table_name
+
 - SQL（スクリプト）ファイルの実行
 
         \i SQLファイル名
@@ -23,4 +27,8 @@ Categories: []
 - psql切断
 
         \q
+
+- エディタでSQL編集
+
+        \e
 
