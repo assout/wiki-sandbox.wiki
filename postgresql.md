@@ -1,8 +1,8 @@
 # PostgreSQL
 
 Date: 2016-08-01 14:23
-Tags: []
-Categories: []
+Tags:[]
+Categories:[]
 
 ---
 
@@ -11,6 +11,10 @@ Categories: []
 - 接続
 
         psql -h hostname -U username -d databasename
+
+    - ポート指定
+
+            psql -h hostname -U username -d databasename -p 32768
 
 - テーブル一覧参照
 
