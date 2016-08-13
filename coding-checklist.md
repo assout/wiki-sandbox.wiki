@@ -29,15 +29,12 @@ Categories:[]
 
 1. 可読性
     - [リーダブルコード ―より良いコードを書くためのシンプルで実践的なテクニック (Theory in practice) : Dustin Boswell, Trevor Foucher, 須藤 功平, 角 征典 : 本 : Amazon.co.jp](https://www.amazon.co.jp/%E3%83%AA%E3%83%BC%E3%83%80%E3%83%96%E3%83%AB%E3%82%B3%E3%83%BC%E3%83%89-%E2%80%95%E3%82%88%E3%82%8A%E8%89%AF%E3%81%84%E3%82%B3%E3%83%BC%E3%83%89%E3%82%92%E6%9B%B8%E3%81%8F%E3%81%9F%E3%82%81%E3%81%AE%E3%82%B7%E3%83%B3%E3%83%97%E3%83%AB%E3%81%A7%E5%AE%9F%E8%B7%B5%E7%9A%84%E3%81%AA%E3%83%86%E3%82%AF%E3%83%8B%E3%83%83%E3%82%AF-Theory-practice-Boswell/dp/4873115655)
-1. Java言語一般としての適切性
+1. Java言語一般
     - [EFFECTIVE JAVA 第2版 (The Java Series) : Joshua Bloch, 柴田 芳樹 : 本 : Amazon](https://www.amazon.co.jp/EFFECTIVE-JAVA-Java-Joshua-Bloch/dp/4621066056)
-1. Javaマルチスレッドプログラミングとしての適切性
+1. Javaマルチスレッドプログラミング
     - [Java並行処理プログラミング ―その「基盤」と「最新API」を究める― : Brian Goetz, Joshua Bloch, Doug Lea : 本 : Amazon.co.jp](https://www.amazon.co.jp/Java%E4%B8%A6%E8%A1%8C%E5%87%A6%E7%90%86%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%9F%E3%83%B3%E3%82%B0-%E2%80%95%E3%81%9D%E3%81%AE%E3%80%8C%E5%9F%BA%E7%9B%A4%E3%80%8D%E3%81%A8%E3%80%8C%E6%9C%80%E6%96%B0API%E3%80%8D%E3%82%92%E7%A9%B6%E3%82%81%E3%82%8B%E2%80%95-Brian-Goetz/dp/4797337206)
-1. リファクタリング
+1. 保守性
     - [Amazon.co.jp: 新装版　リファクタリング　既存のコードを安全に改善する 電子書籍: Martin Fowler, 児玉公信・友野晶夫・平澤章・梅澤真史: Kindleストア](https://www.amazon.co.jp/dp/B01IGW5MG0/ref=dp-kindle-redirect?_encoding=UTF8&btkr=1)
-1. その他（TODO)
-    - [Clean Code アジャイルソフトウェア達人の技 : Robert C. Martin, 花井 志生 : 本 : Amazon](https://www.amazon.co.jp/Clean-Code-%E3%82%A2%E3%82%B8%E3%83%A3%E3%82%A4%E3%83%AB%E3%82%BD%E3%83%95%E3%83%88%E3%82%A6%E3%82%A7%E3%82%A2%E9%81%94%E4%BA%BA%E3%81%AE%E6%8A%80-Robert-Martin/dp/4048676881)
-    - [Amazon.co.jp: 【電子合本版】Code Complete 第2版　完全なプログラミングを目指して 電子書籍: Steve McConnell: 本](https://www.amazon.co.jp/%E3%80%90%E9%9B%BB%E5%AD%90%E5%90%88%E6%9C%AC%E7%89%88%E3%80%91Code-Complete-%E7%AC%AC2%E7%89%88%E3%80%80%E5%AE%8C%E5%85%A8%E3%81%AA%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%9F%E3%83%B3%E3%82%B0%E3%82%92%E7%9B%AE%E6%8C%87%E3%81%97%E3%81%A6-Steve-McConnell-ebook/dp/B01E5DYK1C/ref=sr_1_2?s=books&ie=UTF8&qid=1471060491&sr=1-2&keywords=%E3%82%B3%E3%83%BC%E3%83%89%E3%82%B3%E3%83%B3%E3%83%97%E3%83%AA%E3%83%BC%E3%83%88)
 
 ### 対象読者
 
@@ -382,4 +379,7 @@ Refs: [コードの臭い・脱臭チャート - Strategic Choice](http://d.hate
 ## TODOs
 
 - [ ] 構成が、書籍ベースかカテゴリベースか、一貫性がない
+- [ ] ↓らへんからも持ってこれないか
+    - [Clean Code アジャイルソフトウェア達人の技 : Robert C. Martin, 花井 志生 : 本 : Amazon](https://www.amazon.co.jp/Clean-Code-%E3%82%A2%E3%82%B8%E3%83%A3%E3%82%A4%E3%83%AB%E3%82%BD%E3%83%95%E3%83%88%E3%82%A6%E3%82%A7%E3%82%A2%E9%81%94%E4%BA%BA%E3%81%AE%E6%8A%80-Robert-Martin/dp/4048676881)
+    - [Amazon.co.jp: 【電子合本版】Code Complete 第2版　完全なプログラミングを目指して 電子書籍: Steve McConnell: 本](https://www.amazon.co.jp/%E3%80%90%E9%9B%BB%E5%AD%90%E5%90%88%E6%9C%AC%E7%89%88%E3%80%91Code-Complete-%E7%AC%AC2%E7%89%88%E3%80%80%E5%AE%8C%E5%85%A8%E3%81%AA%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%9F%E3%83%B3%E3%82%B0%E3%82%92%E7%9B%AE%E6%8C%87%E3%81%97%E3%81%A6-Steve-McConnell-ebook/dp/B01E5DYK1C/ref=sr_1_2?s=books&ie=UTF8&qid=1471060491&sr=1-2&keywords=%E3%82%B3%E3%83%BC%E3%83%89%E3%82%B3%E3%83%B3%E3%83%97%E3%83%AA%E3%83%BC%E3%83%88)
 
