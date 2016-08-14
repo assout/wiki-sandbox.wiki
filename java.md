@@ -295,6 +295,16 @@ Refs:
         dependency:analyze-report : analyzes the dependencies of this project and produces a report that summarises which are: used and declared; used and undeclared; unused and declared.
         dependency:analyze-duplicate : analyzes the <dependencies/> and <dependencyManagement/> tags in the pom.xml and determines the duplicate declared dependencies.
 
+### Maven Compiler Plugin
+
+- mavenのコンパイルjavaバージョンを指定する
+
+        <properties>
+            <java.version>1.8</java.version>
+            <maven.compiler.target>${java.version}</maven.compiler.target>
+            <maven.compiler.source>${java.version}</maven.compiler.source>
+        </properties>
+
 ### Maven Help Plugin
 
 - 有効なpomを表示
