@@ -400,4 +400,4 @@ TODO
 - [ ] ↓らへんからも持ってこれないか
     - [Clean Code アジャイルソフトウェア達人の技 : Robert C. Martin, 花井 志生 : 本 : Amazon](https://www.amazon.co.jp/Clean-Code-%E3%82%A2%E3%82%B8%E3%83%A3%E3%82%A4%E3%83%AB%E3%82%BD%E3%83%95%E3%83%88%E3%82%A6%E3%82%A7%E3%82%A2%E9%81%94%E4%BA%BA%E3%81%AE%E6%8A%80-Robert-Martin/dp/4048676881)
     - [Amazon.co.jp: 【電子合本版】Code Complete 第2版　完全なプログラミングを目指して 電子書籍: Steve McConnell: 本](https://www.amazon.co.jp/%E3%80%90%E9%9B%BB%E5%AD%90%E5%90%88%E6%9C%AC%E7%89%88%E3%80%91Code-Complete-%E7%AC%AC2%E7%89%88%E3%80%80%E5%AE%8C%E5%85%A8%E3%81%AA%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%9F%E3%83%B3%E3%82%B0%E3%82%92%E7%9B%AE%E6%8C%87%E3%81%97%E3%81%A6-Steve-McConnell-ebook/dp/B01E5DYK1C/ref=sr_1_2?s=books&ie=UTF8&qid=1471060491&sr=1-2&keywords=%E3%82%B3%E3%83%BC%E3%83%89%E3%82%B3%E3%83%B3%E3%83%97%E3%83%AA%E3%83%BC%E3%83%88)
-
+- [ ] 「仕様との適合性」をチェックする項目がない
