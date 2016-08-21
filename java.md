@@ -167,7 +167,7 @@ Refs: [javac - Java プログラミング言語コンパイラ](http://docs.orac
     - Refs:
         - [実はJUnit4のassertThat()ってしっくりこないんです！（特に、メタプログラミングするレイヤでは） - 達人プログラマーを目指して](http://d.hatena.ne.jp/ryoasai/20110502/1304339487)
         - [hamcrestのMatcherメモ - 都元ダイスケ IT-PRESS](http://d.hatena.ne.jp/daisuke-m/20090710/1247181113)
-- equalTo と is
+- `equalTo` と `is`
     > is は equalTo の構文糖であるため、以下は全て等価です。
     >
     > assertThat(actual, equalTo(expected));
@@ -184,9 +184,19 @@ Refs: [javac - Java プログラミング言語コンパイラ](http://docs.orac
 
             mvn hoge -DskipTests=true
 
+            // pomに書く場合
+            <properties>
+              <skipTests>true</skipTests>
+            </properties>
+
     - テストコードのコンパイル、およびテストの実行をスキップする
 
             mvn hoge mvn install -Dmaven.test.skip=true
+
+            // pomに書く場合
+            <properties>
+              <maven.test.skip>true</maven.test.skip>
+            </properties>
 
     > 後者の場合、jar:test-jar(org.apache.maven.plugins:maven-jar-plugin:test-jar) もスキップされるようになるため、意図的に *-tests.jar を作成している場合は注意が必要です。
 

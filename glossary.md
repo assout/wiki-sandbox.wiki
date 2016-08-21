@@ -1,7 +1,7 @@
 # glossary - 用語集
 
 Date: 2016-06-26 01:20
-Tags: []
+Tags: [ ]
 Categories: []
 
 ---

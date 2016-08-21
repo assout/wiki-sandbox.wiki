@@ -190,6 +190,7 @@ TasksにPackage Explorerで選択した範囲のみ表示する
 - `EasyShell` : From Marketplace
 - `EclEmma Java Code Coverage(jacoco)` : From Marketplace
 - `Eclipse Checkstyle Plug-in` : From Marketplace
+- `Eclipse Class Decompiler` : From Marketplace
 - `Eclipse Explorer for Java` : From Marketplace : `EasyShell`でもできるがキーストロークが長いので。 : TODO: 1回しか実行できない
 - `Eclipse Metrics Plugin(frank sauer)` : <http://metrics.sourceforge.net/update>
 - `FindBugs Eclipse Plugin` : From Marketplace
