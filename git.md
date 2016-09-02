@@ -120,7 +120,7 @@ Categories: []
 
 - 別の名前に変更する
 
-        git branch -m master mymaster
+        git branch -m master master_after
 
 - ブランチ作成とチェックアウトを同時にする
 
