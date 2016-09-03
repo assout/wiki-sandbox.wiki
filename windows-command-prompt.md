@@ -251,6 +251,7 @@ Refs: [Vimを使う上でのIME(日本語入力)の取り扱い with AutoHotKey]
     mingw-w64-x86_64-gcc \
     mingw-w64-x86_64-go \
     mingw-w64-x86_64-libnotify \
+    mingw-w64-x86_64-jq \
     mingw-w64-x86_64-make \
     mingw-w64-x86_64-nodejs \
     mingw-w64-x86_64-python3-pip
@@ -584,13 +585,13 @@ ShellCheckをインストール
             C:\Users\admin\AppData\Roaming\Microsoft\Templates
             C:\Users\admin\AppData\Roaming\Microsoft\Templates\Document Themes
 
-- `/d/admin`配下のGithub管理してないもの
+- `${HOME}(/d/admin)`配下のGithub管理してないもの
     - Documents
     - memolist.wiki
         - local
     - scripts
         - local
-- $HOMEフォルダ(`/c/Users/admin`)配下のGitHub管理してないもの
+- `%homepath%(/c/Users/admin)`配下のGitHub管理してないもの
     - hoge.local
 
 ### 出るときにやること

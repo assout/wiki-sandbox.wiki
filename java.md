@@ -233,11 +233,7 @@ Refs: [javac - Java プログラミング言語コンパイラ](http://docs.orac
 
 - クイックスタートアーキタイプ
 
-        mvn archetype:generate \
-           -DarchetypeArtifactId=maven-archetype-quickstart \
-           -DinteractiveMode=false \
-           -DgroupId=sandbox \
-           -DartifactId=hoge
+        mvn archetype:generate -DarchetypeArtifactId=maven-archetype-quickstart -DinteractiveMode=false -DgroupId=sandbox -DartifactId=hoge
 
 ### Phase
 
