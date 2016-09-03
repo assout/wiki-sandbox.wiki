@@ -7,36 +7,27 @@ Categories: []
 ---
 
 - 以下の2つを使う
-    - Trello
+    - Wunderlist
     - Todo.txt
         - Vim - todo.txt plugin
 - Principles: あんまりきっちりルール作らない
 
-## Trello
+## Wunderlist
 
-### Board, Cards
+重要度×難易度でカテゴライズ
 
-- Inbox: とりあえずタスク入れる
-    - ToDo: とりあえずいれるもの
-    - High - Important * Easy     : 重要だし簡単。すぐやる。
-    - Mid - Important * Hard      : 重要だが難しい。歯を食いしばりながらやる。
-    - Low - Unimportant * Easy    : 重要じゃないが簡単。まあやればよい。
-    - Lowest - Unimportant * Hard : 重要じゃないのに難しい。基本塩漬けでもいいくらい。
-    - Impossible                  : 着手したけど問題あって目処見えない奴。
-    - Pending                     : わけあって中断中のもの、外部要因で止まっているもの。
-    - Idea                        : 思いついたアプリ構想とか。
-    - Unnecessary                 : 不要になったが解決しなかったもの。
-    - Doing
-    - Done
-- Family
-    - ToDo
-    - Doing
-    - Done
-    - 稟議
-- ProjectA: e.g. Line BOT開発
-    - ToDo
-    - Doing
-    - Done
-- ProjectB
+List
+
+- [Job]                                      : 仕事関係
     - ...
-- ...
+- [Family]                                   : 家関係
+    - ...
+- [Project hoge]                             : プロジェクトごと。e.g. Poyo bot
+    - ...
+- High (Important * Easy)                    : 重要だし簡単。すぐやる。
+- Mid (Important * Hard)(Unimportant * Easy) : 重要だが難しい。歯を食いしばりながらやる。
+- Low - Unimportant * Hard                   : 重要じゃないのに難しい。基本塩漬けでもいいくらい。
+- Impossible                                 : 着手したけど問題あってめど見えない奴。
+- Pending                                    : わけあって中断中のもの、外部要因で止まっているもの。
+- Idea                                       : 思いついたアプリ構想とか。
+- Unnecessary                                : 不要になったが解決しなかったもの。
