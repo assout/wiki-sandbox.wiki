@@ -254,7 +254,8 @@ Refs: [Vimを使う上でのIME(日本語入力)の取り扱い with AutoHotKey]
     mingw-w64-x86_64-jq \
     mingw-w64-x86_64-make \
     mingw-w64-x86_64-nodejs \
-    mingw-w64-x86_64-python3-pip
+    mingw-w64-x86_64-oniguruma \
+    mingw-w64-x86_64-python3-pip \
     mingw-w64-x86_64-ruby \
     patch \
     patchutils \
@@ -277,9 +278,12 @@ Refs: [Vimを使う上でのIME(日本語入力)の取り扱い with AutoHotKey]
     winpty \
     zip \
 
-- Note: `xmllint`はデフォルトで入ってるっぽい
-- Note: `procps`は`pgrep`, `pkill`, `ps`, `watch`コマンドなどが入ってる
-- Note: `mingw-w64-x86_64-gcc`は`fzf`のために入れてる(結局`fzf`はうまく動いてないが)
+Note:
+
+- `xmllint`はデフォルトで入ってるっぽい
+- `procps`は`pgrep`, `pkill`, `ps`, `watch`コマンドなどが入ってる
+- `mingw-w64-x86_64-gcc`は`fzf`のために入れてる(結局`fzf`はうまく動いてないが)
+- `mingw-w64-x86_64-oniguruma`は`jq`のために入れてる
 
 ##### Install with npm
 
