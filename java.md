@@ -10,6 +10,18 @@ Categories: []
 
 - CDI/Weld : Refs: [cdi-weld](cdi-weld)
 
+## Coding Standard - コーディング規約
+
+規約                                                                                                                                                             | 著作者               | 備考
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------|:--
+[Writing Robust Java Code](http://www.ambysoft.com/downloads/javaCodingStandards.pdf)                                                                            | Scott W. Ambler      |
+[オブジェクト倶楽部版 Javaコーディング標準](http://objectclub.jp/community/codingstandard/CodingStd.pdf)                                                         | オブジェクト倶楽部   |
+[電通国際情報際サービス版 Javaコーディング規約2004](http://objectclub.jp/community/codingstandard/JavaCodingStandard2004.pdf)                                    | 電通国際情報サービス |
+[JJGuideline （Java - J2EE Conventions and Guidelines）](http://www.fedict.belgium.be/sites/default/files/downloads/Java_J2EE_conventions_and_guidelines_EN.pdf) | Stephan.J & JCS Team |
+[Google Java Style (非公式和訳)](https://kazurof.github.io/GoogleJavaStyle-ja/)                                                                                  | Google               |
+[Acroquest Technology Javaコーディング規約](https://www.acroquest.co.jp/webworkshop/javacordingrule/Acroquest_JavaCodingStandard_6_7.pdf)                        | Acroquest Technology |
+[Future Enterprise Coding Standards](https://future-architect.github.io/articles/20160902/)                                                                      | Future Architect     | Java 8対応版
+
 ## Java SE
 
 ### Code idiom
