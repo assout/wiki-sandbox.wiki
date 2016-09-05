@@ -307,7 +307,6 @@ Important:
 
             "(?<!Ubuntu|Debian GNU) Linux" は、"Vine Linux" の "Linux" には一致するが、"Ubuntu Linux" の "Linux" には一致しない。
 
-
 ## Commands
 
 ### Grep
