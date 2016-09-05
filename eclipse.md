@@ -193,6 +193,7 @@ TasksにPackage Explorerで選択した範囲のみ表示する
 - `Eclipse Class Decompiler` : From Marketplace
 - `Eclipse Explorer for Java` : From Marketplace : `EasyShell`でもできるがキーストロークが長いので。 : TODO: 1回しか実行できない
 - `Eclipse Metrics Plugin(frank sauer)` : <http://metrics.sourceforge.net/update>
+- `Eclipse Postfix Code Completion Plugin` : <https://raw.githubusercontent.com/trylimits/Eclipse-Postfix-Code-Completion/master/org.eclipse.jdt.postfixcompletion.updateSite/target/site/>
 - `FindBugs Eclipse Plugin` : From Marketplace
 - `HTML Editor (WTP) Mars` : From Marketplace
 - `JBoss Tools` - FreeMaker IDE
