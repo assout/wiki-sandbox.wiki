@@ -348,6 +348,10 @@ ${HOME}/.npmrcを作成
     go get github.com/yuroyoro/gommit-m
     go get github.com/42wim/matterstuff/mattertee
 
+##### Install with pip
+
+    pip install github-backup
+
 ##### Options...
 
 Refs: .minttyrc
