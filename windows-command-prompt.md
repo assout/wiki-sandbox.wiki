@@ -519,8 +519,6 @@ ShellCheckをインストール
     - Backup
     - Desktop
     - Development
-        - {ghq management repos}
-        - local
         - workspace
     - Documents
         - caputure
@@ -532,6 +530,8 @@ ShellCheckをインストール
         - todo
     - Downloads
     - Tools
+    - .go
+    - .ghq
     - .vim
         - plugged
         - dict

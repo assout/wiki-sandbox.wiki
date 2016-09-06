@@ -43,30 +43,10 @@ Categories: []
 
         -Dfile.encoding=utf-8
 
-まとめ
+- プラグインの英語化(特にFindBugs)
 
-    -startup
-    plugins/org.eclipse.equinox.launcher_1.3.100.v20150511-1540.jar
-    --launcher.library
-    plugins/org.eclipse.equinox.launcher.win32.win32.x86_64_1.1.300.v20150602-1417
-    -product
-    org.eclipse.epp.package.java.product
-    --launcher.defaultAction
-    openFile
-    --launcher.XXMaxPermSize
-    256M
-    -showsplash
-    org.eclipse.platform
-    --launcher.XXMaxPermSize
-    256m
-    --launcher.defaultAction
-    openFile
-    --launcher.appendVmargs
-    -vmargs
-    -Dosgi.requiredJavaVersion=1.7
-    -Xms1g
-    -Xmx2g
-    -Dfile.encoding=utf-8
+        -Duser.language=en
+        -Duser.country=US
 
 ### Tool Bar
 
@@ -240,12 +220,14 @@ TODO: デフォルトとの差分だけを管理できないか
 
 ### FindBugs
 
-- analysis effort : Maximal
+最も厳しくする。
+
+- analysis effort: Maximal
 - Reporter Configuration
-    - Minimum rank to report : 20 (Of Concern)
-    - レポートする最小の優先度 : Low
-    - Reported (visible) bug categories : all check.
-    - Mark bugs with ... rank as: Info (all)
+    - Minimum rank to report: 20 (Of Concern)
+    - Minimum confidence to report: Low
+    - Reported (visible) bug categories: all check.
+- Detector configuration: all check.
 
 ### M2Eclipse(m2e)
 

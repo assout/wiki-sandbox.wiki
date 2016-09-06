@@ -53,11 +53,6 @@ Categories: []
         - Backup/
         - Desktop/
         - Development/
-            - ansible-playbooks/
-            - docker/
-            - dotfiles/
-            - scripts/
-            - vim-plugins/
             - workspace/
         - Documents/
         - Downloads/
@@ -69,8 +64,9 @@ Categories: []
         - Templates/
         - Videos/
         - Today/ -> Backup/YYYYmmdd/
-        - dotfiles/ -> Development/dotfiles/
-        - memolist/ -> Dropbox/memolist/
+        - .ghg/
+        - .ghq/
+        - .go/
     - usr/
         - local/
             - src/
