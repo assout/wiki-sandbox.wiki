@@ -628,6 +628,10 @@ Refs: [DigiLoog » Linuxの各圧縮コマンド実行速度と圧縮率を測�
             diff -r --exclude="*.log" foo bar
             diff -r --exclude="*.log" --exclude=".svn" foo bar
 
+    - 改行コードの違いを無視する
+
+            --strip-trailing-cr
+
 - du - ディレクトリサイズ表示 :
 
         du -h --max-depth=1
