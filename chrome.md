@@ -137,8 +137,8 @@ Keys
 #### Instant Translate
 
 - Settings
-    - (Shift +) T : Automatic detection -> Japanese : 'T' ranslate Note: GitHubだとT使えないのでShift prefixも
-    - Alt + T : Japanese -> English
+    - `;`         : Automatic detection -> Japanese
+    - `Shift + ;` : Japanese -> English
 - Caution: TODO: chromeの認証ダイアログが閉じられちゃう？ @office
 
 #### Octotree
