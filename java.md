@@ -247,9 +247,19 @@ Refs: [javac - Java プログラミング言語コンパイラ](http://docs.orac
 
     Refs: [Maven – Introduction to the POM](http://maven.apache.org/guides/introduction/introduction-to-the-pom.html)
 
-- クイックスタートアーキタイプ
+### archetype
+
+- クイックスタート
 
         mvn archetype:generate -DarchetypeArtifactId=maven-archetype-quickstart -DinteractiveMode=false -DgroupId=sandbox -DartifactId=hoge
+
+- ルート
+
+        mvn archetype:generate -DarchetypeGroupId=org.codehaus.mojo.archetypes -DarchetypeArtifactId=pom-root -DinteractiveMode=false -DgroupId=sandbox -DartifactId=hoge
+
+- Java 8
+
+        mvn archetype:generate -DarchetypeGroupId=pl.org.miki -DarchetypeArtifactId=java8-quickstart-archetype -DinteractiveMode=false -DgroupId=com.sandbox -DartifactId=hello 
 
 ### Phase
 
