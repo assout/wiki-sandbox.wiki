@@ -189,7 +189,8 @@ TasksにPackage Explorerで選択した範囲のみ表示する
 - `StepCounter` : <https://github.com/takezoe/stepcounter>
 - `TM Terminal` : From Marketplace
 - `Vrapper` : <http://vrapper.sourceforge.net/update-site/stable> : MarketplaceにもあるがpluginをどうせURLから入れる。unstableのほうが機能豊富
-- `eclipse-pmd (PMD)` : From Marketplace
+- `eclipse-pmd` : From Marketplace TODO 不要？
+- `pmd-eclipse-plugin` : From Marketplace
 
 ### Useless
 
