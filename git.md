@@ -355,6 +355,10 @@ Categories: []
 
         git fetch
 
+    - すべてのリモートを取得
+
+            git fetch --all
+
 - push - 更新する
 
         git push

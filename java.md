@@ -9,6 +9,7 @@ Categories: []
 ## Prelude
 
 - CDI/Weld : Refs: [cdi-weld](cdi-weld)
+- Maven : Refs: [Maven](maven)
 
 ## Coding Standard - コーディング規約
 
