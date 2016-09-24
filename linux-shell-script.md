@@ -244,6 +244,7 @@ Rules
 ### Refs.
 
 - [コマンドラインプログラムにおける引数、オプションなどの標準仕様 プログラマーズ雑記帳](http://yohshiy.blog.fc2.com/blog-entry-260.html)
+- [コマンドラインツールを書くなら知っておきたい Bash の 予約済み Exit Code - Qiita](http://qiita.com/Linda_pp/items/1104d2d9a263b60e104b)
 
 ## Regex - Regular Expression
 
