@@ -359,6 +359,10 @@ Categories: []
 
             git fetch --all
 
+    - ブランチの削除情報も取得
+
+            git fetch --prune
+
 - push - 更新する
 
         git push

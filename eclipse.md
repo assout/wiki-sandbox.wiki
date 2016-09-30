@@ -137,6 +137,8 @@ TasksにPackage Explorerで選択した範囲のみ表示する
                 - Indentation
                     - General settings
                         - Tab size: 2
+                - Comments
+                    - Enable line comment formatting : uncheck
     - Editor
         - Content Assist
             - Advanced

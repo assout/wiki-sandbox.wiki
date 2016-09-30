@@ -356,6 +356,13 @@ ${HOME}/.npmrcを作成
 
     pip install github-backup
 
+##### Install from source
+
+    ghq get https://github.com/jhawthorn/fzy.git
+    // msys2_shell.cmd で起動
+    make
+    make install
+
 ##### Options...
 
 Refs: .minttyrc
