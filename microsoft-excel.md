@@ -296,7 +296,3 @@ TODO: もっと簡単にできないか
 
 - [Excel のショートカット キーとファンクション キーについて](http://office.microsoft.com/ja-jp/excel-help/HP010073848.aspx)
 
-## TODOs
-
-- TODO: クイックアクセスツールバーからRelax Toolsの分が消失することがある
-
