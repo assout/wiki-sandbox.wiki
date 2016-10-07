@@ -95,28 +95,19 @@ Refs:
 
 ## Plugin
 
-- Apache Maven Javadoc Plugin
+### Maven Compiler Plugin
 
-        mvn javadoc:javadoc
+- mavenのコンパイルjavaバージョンを指定する
 
-- Apache Maven Eclipse Plugin
+        <properties>
+            <java.version>1.8</java.version>
+            <maven.compiler.target>${java.version}</maven.compiler.target>
+            <maven.compiler.source>${java.version}</maven.compiler.source>
+        </properties>
 
-        mvn eclipse:eclipse
+### Maven Dependency Plugin
 
-- Apache Maven Dependency Plugin
-
-        mvn dependency:tree
-
-- Maven Help Plugin
-
-        mvn help:effective-pom
-
-- Maven Graph Plugin
-    - サブモジュール間の依存関係グラフ表示
-
-            mvn org.fusesource.mvnplugins:maven-graph-plugin:reactor -Dhide-external=true
-
-## Apache Maven Dependency Plugin
+    mvn dependency:tree
 
 - コマンドラインで指定したartifactを取得
 
@@ -144,17 +135,17 @@ Refs:
         dependency:analyze-report : analyzes the dependencies of this project and produces a report that summarises which are: used and declared; used and undeclared; unused and declared.
         dependency:analyze-duplicate : analyzes the <dependencies/> and <dependencyManagement/> tags in the pom.xml and determines the duplicate declared dependencies.
 
-## Maven Compiler Plugin
+### Maven Eclipse Plugin
 
-- mavenのコンパイルjavaバージョンを指定する
+    mvn eclipse:eclipse
 
-        <properties>
-            <java.version>1.8</java.version>
-            <maven.compiler.target>${java.version}</maven.compiler.target>
-            <maven.compiler.source>${java.version}</maven.compiler.source>
-        </properties>
+### Maven Graph Plugin
 
-## Maven Help Plugin
+- サブモジュール間の依存関係グラフ表示
+
+        mvn org.fusesource.mvnplugins:maven-graph-plugin:reactor -Dhide-external=true
+
+### Maven Help Plugin
 
 - 有効なpomを表示
 
@@ -163,4 +154,14 @@ Refs:
 - 有効なsettingsを表示
 
         mvn help:effective-settings
+
+### Maven Javadoc Plugin
+
+    mvn javadoc:javadoc
+
+### Maven Surefire Plugin
+
+- 特定のクラス、メソッドのみ実行
+
+        mvn test -Dtest=fooClass#barMethod
 
