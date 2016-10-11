@@ -590,7 +590,18 @@ Refs: [DigiLoog » Linuxの各圧縮コマンド実行速度と圧縮率を測�
 
             top -c
 
-### Network
+### Network (iproute2)
+
+- ss - ソケットの調査
+    - ソケットの表示
+
+            ss -antup
+
+        - リッスンしているポートの確認
+
+                ss -antup | grep LISTEN
+
+### Network (deprecated - net-tools)
 
 - TODO
     - dig
@@ -603,6 +614,7 @@ Refs: [DigiLoog » Linuxの各圧縮コマンド実行速度と圧縮率を測�
 - netstat - リッスンしているポートの確認 :
 
         netstat -tanp | grep LISTEN
+
 
 ### Useful commands
 
