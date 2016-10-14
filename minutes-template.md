@@ -6,51 +6,48 @@ Categories: []
 
 ---
 
-- 議事録ファイル名
-    - rule
+## 議事録ファイル名
 
-            <ticket number>_<ticket name>_議事メモ_<作成日(yyyymmdd)>_<revision>.md
+- rule
 
-    - example
+        <ticket number>_<ticket name>_議事メモ_<作成日(yyyymmdd)>_<revision>.md
 
-            1234_環境構築手順書作成_議事メモ_20141010_r1.md
+- example
 
-    めんどくさいのでmemolistで作ってもよい。そのときのメモタイトルは以下とする。
-    - rule
+        1234_環境構築手順書作成_議事メモ_20141010_r1.md
 
-            minutes of ticket <ticket number>
+めんどくさいのでmemolistで作ってもよい。そのときのメモタイトルは以下とする。
+- rule
 
-    - example
+        minutes of ticket <ticket number>
 
-            minutes of ticket 5866
+- example
 
-以下内容フォーマット。
+        minutes of ticket 5866
 
-```
-# レビュー議事録
 
-## 前提
+## 内容フォーマット&Example
 
-### 参加者(敬称略)
+```markdown
+# 議事録 - hogeについての打ち合わせ
 
-- 佐藤
-- 鈴木
-- 田中記
+## 日時/場所/参加者
 
-### 場所
-
-hoge
-
-### 日時
-
-2016/04/20 15:00-17:30
+- 日時: 2016/04/20 15:00-17:30
+- 場所: hoge会議室
+- 参加者(敬称略)
+    - 佐藤(主催)
+    - 鈴木
+    - 田中(記)
 
 ## 資料
 
     xxx.xlsx
+    yyy.xlsx
 
 ## レビューの目的
 
+なになにを
 - xxx
 
 ## 決定事項/要点
