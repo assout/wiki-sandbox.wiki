@@ -349,8 +349,8 @@ ${HOME}/.npmrcを作成
 
 ##### Install with go
 
-    go get github.com/yuroyoro/gommit-m
     go get github.com/42wim/matterstuff/mattertee
+    go get github.com/yuroyoro/gommit-m
 
 ##### Install with pip
 
