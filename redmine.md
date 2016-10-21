@@ -55,7 +55,8 @@ Categories: []
 TODO: 整理
 
 以下の軸でカスタムクエリ作る
-各軸に対し"Status"のバリエーションを作る
+
+`{tracker} - {version}`
 
 - 対象バージョン
 - グループ条件 = 担当者
@@ -75,9 +76,8 @@ Status
 
 Example
 
-- Tracker - Bug
-- Tracker - Feature
-- Tracker - Task
-- Tracker - Issue
+- Bugs - v1.0
+- Bugs - v2.0
+- Tasks - v1.0
 
 
