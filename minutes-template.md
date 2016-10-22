@@ -17,6 +17,7 @@ Categories: []
         1234_環境構築手順書作成_議事メモ_20141010_r1.md
 
 めんどくさいのでmemolistで作ってもよい。そのときのメモタイトルは以下とする。
+
 - rule
 
         minutes of ticket <ticket number>
@@ -24,7 +25,6 @@ Categories: []
 - example
 
         minutes of ticket 5866
-
 
 ## 内容フォーマット&Example
 
