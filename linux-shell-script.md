@@ -615,7 +615,6 @@ Refs: [DigiLoog » Linuxの各圧縮コマンド実行速度と圧縮率を測�
 
         netstat -tanp | grep LISTEN
 
-
 ### Useful commands
 
 - chown - 再帰的に所有者変更 :
