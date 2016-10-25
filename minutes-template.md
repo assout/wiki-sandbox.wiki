@@ -70,4 +70,9 @@ Categories: []
     - -> xxxをyyyに修正しました。
 - yyyは修正すること。
     - -> yyyをzzzに修正しました。
+
+## ホワイトボード
+
+![wb_1](hoge.png)
 ```
+
