@@ -360,12 +360,12 @@ Refs:
 
 `neosnippet-snippets`でよく使うもの
 
-- df, datetime_iso8601: 2016-10-26T12:41:24
-- dd, date_iso8601: 2016-10-26
-- dt, time_colon: 12:40:58
-- fname, filename: vim.md
-- bname, basename: vim
-- path: /d/admin/.ghq/github.com/assout/memolist.wiki/vim.md
+- `df`, `datetime_iso8601` : 2016-10-26T12:41:24
+- `dd`, `date_iso8601`     : 2016-10-26
+- `dt`, `time_colon`       : 12:40:58
+- `fname`, `filename`      : vim.md
+- `bname`, `basename`      : vim
+- `path`                   : /d/admin/.ghq/github.com/assout/memolist.wiki/vim.md
 
 ### Unite
 
