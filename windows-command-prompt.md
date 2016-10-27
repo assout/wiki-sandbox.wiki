@@ -198,8 +198,10 @@ Refs: [Vimを使う上でのIME(日本語入力)の取り扱い with AutoHotKey]
         vim /etc/fstab
         noacl -> acl
 
-    - Refs: [MSYS2と格闘 (2) - できないことはやりたくない](http://yaritakunai.hatenablog.com/entry/2014/12/09/202743)
+    - Refs: [MSYS2と格闘 (2) - できないことはやりたくない](http://yaritakuni.hatenablog.com/entry/2014/12/09/202743)
     - Caution: ただ全ファイルがデフォルト777になってしまうっぽく出来ればやりたくない
+    - ファイルのx権限がない状態だと`start`が実行できないため、`noacl`に戻している。いったん今は実害無し。
+        - -> 結局ダメだった。模索中。
 
 - Workaround for openssh
 
