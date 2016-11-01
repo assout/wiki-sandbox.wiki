@@ -15,9 +15,6 @@ Categories: []
 
 ### General
 
-- ツールバーのテキスト表示無効化:
-        Right click - Show text - uncheck
-- Perspective tool-barを左端に移動.
 - Tool bar - Next Annotation ▼ - Error以外 : unchecked.(エラーのみを修正していくことが多いので) : TODO: Error/Warningを両方区別して飛びたい
 - Perspective
     - Outlineを右にする
@@ -109,9 +106,6 @@ TasksにPackage Explorerで選択した範囲のみ表示する
             - Displayed tab width: 2
             - Show print margin - print margin column: specify same with Java Maximum line width value(e.g. 100).
             - Show whitespace characters : checked
-                - configure visibility
-                    - Space
-                        - Enclosed : unchecked
             - Spelling
                 - Enable spell checking : check
                 - User defined dictionary : specify
