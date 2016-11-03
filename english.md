@@ -10,6 +10,10 @@ Categories: []
 
 技術英語は [software-construction](software-construction)
 
+## カタカナ英語
+
+[「オユシュオ!?」脳科学×ネイティブ公認、超通じるカタカナ英語がすごい｜今日のおすすめ｜講談社BOOK倶楽部](http://news.kodansha.co.jp/20161018_b02)
+
 ## Notes
 
 No, Non, Notの違い
