@@ -70,7 +70,7 @@ Categories: []
 
         mvn archetype:generate -DarchetypeArtifactId=maven-archetype-quickstart -DinteractiveMode=false -DgroupId=sandbox -DartifactId=hoge
 
-- ルート
+- ルートプロジェクト
 
         mvn archetype:generate -DarchetypeGroupId=org.codehaus.mojo.archetypes -DarchetypeArtifactId=pom-root -DinteractiveMode=false -DgroupId=sandbox -DartifactId=hoge
 
@@ -93,7 +93,13 @@ Refs:
 - [ビルド・ライフサイクル Maven3のはじめかた](https://kengotoda.gitbooks.io/what-is-maven/content/primer/build-lifecycle.html)
 - [Undertree's Lab: Mavenのビルドライフサイクル](http://undertrees-lab.blogspot.jp/2011/11/maven.html)
 
-## Plugin
+## Plugin Development
+
+> WikiによるとMojoExecutionExceptionは設定に問題がありMojoの実行ができなかったときに、MojoFailureExceptionは依存関係やプロジェクトが持つソースコードに問題がありMojoの実行が失敗したときに投げる必要があります。
+>
+> Refs: [単体テストを作成する · Maven3のはじめかた](https://kengotoda.gitbooks.io/what-is-maven/content/implement-plugin/unit-test.html)
+
+## Plugins
 
 ### Maven Compiler Plugin
 
