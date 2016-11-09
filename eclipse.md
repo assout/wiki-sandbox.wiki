@@ -108,7 +108,7 @@ TasksにPackage Explorerで選択した範囲のみ表示する
             - Show whitespace characters : checked
             - Spelling
                 - Enable spell checking : check
-                - User defined dictionary : specify
+                - User defined dictionary : specify(hoge.add)
                 - Encoding : UTF-8
     - Keys
         - Scheme: `Vim's key bindings`(pluginインストール後じゃないとできない)
