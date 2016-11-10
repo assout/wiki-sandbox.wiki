@@ -210,6 +210,7 @@ Categories: []
 
         git log -- ./foo ./bar
         git log -- .
+        git log -- *.xml
 
 ### show - コミットログと変更点を確認
 
