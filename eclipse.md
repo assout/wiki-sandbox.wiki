@@ -171,6 +171,7 @@ TasksにPackage Explorerで選択した範囲のみ表示する
 - `Eclipse Metrics Plugin(frank sauer)` : <http://metrics.sourceforge.net/update>
 - `Eclipse Postfix Code Completion Plugin` : <https://raw.githubusercontent.com/trylimits/Eclipse-Postfix-Code-Completion/master/org.eclipse.jdt.postfixcompletion.updateSite/target/site/>
 - `FindBugs Eclipse Plugin` : From Marketplace
+- `Groovy Eclipse` : <http://dist.springsource.org/snapshot/GRECLIPSE/e4.5/>
 - `HTML Editor (WTP) Mars` : From Marketplace
 - `JBoss Tools` - FreeMaker IDE
 - `JBoss Tools` - JBoss OpenShift Tools
