@@ -161,6 +161,7 @@ TasksにPackage Explorerで選択した範囲のみ表示する
 
 ## Plug-ins
 
+- `AnyEdit tools plugin` : From Marketplace
 - `Codic Eclipse Plugin` : <http://kenji-namba.github.io/codic-eclipse-plugin/updates> <https://github.com/kenji-namba/codic-eclipse-plugin>
 - `DBViewer` : From Marketplace
 - `EasyShell` : From Marketplace
