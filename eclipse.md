@@ -97,6 +97,11 @@ TasksにPackage Explorerで選択した範囲のみ表示する
             - Basic
                 - Text Font : Ricty Diminished : 10
     - Editors
+        - AnyEdit Tools
+            - Auto - Convert
+                - Remove trailing whitespace: off
+            - Convert...
+                - Save modified editor buffer before executing actions: off
         - File Associations
             - ftl TODO: ?
         - Structured Text Editors
@@ -174,8 +179,8 @@ TasksにPackage Explorerで選択した範囲のみ表示する
 - `FindBugs Eclipse Plugin` : From Marketplace
 - `Groovy Eclipse` : <http://dist.springsource.org/snapshot/GRECLIPSE/e4.5/>
 - `HTML Editor (WTP) Mars` : From Marketplace
-- `JBoss Tools` - FreeMaker IDE
-- `JBoss Tools` - JBoss OpenShift Tools
+- `JBoss Tools - FreeMaker IDE` : From Marketplace
+- `JBoss Tools - JBoss OpenShift Tools` : From Marketplace
 - `Java Decompiler Eclipse Plug-in` : <http://jd.benow.ca/jd-eclipse/update> : required Microsoft Visual C++ 2008 SP1 Redistributable Package
 - `Lombok`
 - `M2Eclipse(m2e)` : built-in

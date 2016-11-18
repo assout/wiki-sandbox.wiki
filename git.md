@@ -325,9 +325,11 @@ Categories: []
 - 確認
 
         git clean -n
+
 - 削除
 
         git clean -f
+
 - ディレクトリも対象
 
         git clean -d
