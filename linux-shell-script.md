@@ -797,6 +797,15 @@ Refs: [DigiLoog » Linuxの各圧縮コマンド実行速度と圧縮率を測�
 
             paste -d , foo.txt bar.txt
 
+    - 複数行を結合
+        - 2行ごとに1行に結合(カンマ区切り)
+
+                cat hoge.txt | paste -d , - -
+
+        - 3行ごとに1行に結合(カンマ区切り)
+
+                cat hoge.txt | paste -d , - - -
+
 - pgrep - プロセスをgrep
 
         pgrep -f fooProc
