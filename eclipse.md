@@ -458,4 +458,6 @@ Refs: [EclipseによるJavaアプリケーションのデバッグ](http://www.o
     Refs: [Eclipseでローカルのファイルを元に戻す方法 Hack](http://hack.aipo.com/archives/1447/)
 - 補完アクション(Save Actions)が無効にならない
     Any Edit プラグインが悪さしている可能性がある。[アウトプットメモ: eclipseでソースコードを保存したときに&#12289;空の行のインデントが自動で削除されないようにする方法](http://y188ra.blogspot.jp/2011/01/eclipse.html)
+- ローカルヒストリーから復元: `Package Explorer`で右クリック -> `Restore from Local History...`を選択
+
 
