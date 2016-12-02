@@ -36,3 +36,11 @@ Categories:[]
 
         \e
 
+- セッションを確認
+
+        SELECT * FROM pg_stat_activity;
+
+- セッションをすべて切断
+
+        SELECT pg_terminate_backend(pid) FROM pg_stat_activity WHERE datname = 'DB名' AND pid <> pg_backend_pid();
+
