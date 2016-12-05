@@ -257,6 +257,7 @@ Refs: [Vimを使う上でのIME(日本語入力)の取り扱い with AutoHotKey]
     mingw-w64-x86_64-make \
     mingw-w64-x86_64-nodejs \
     mingw-w64-x86_64-oniguruma \
+    mingw-w64-x86_64-python2-pip \
     mingw-w64-x86_64-python3-pip \
     mingw-w64-x86_64-ruby \
     patch \
