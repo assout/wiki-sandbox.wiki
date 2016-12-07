@@ -19,3 +19,4 @@ Categories: []
 - アクセス可能か確認
 
         aws ec2 describe-instance
+
