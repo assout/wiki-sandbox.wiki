@@ -570,3 +570,4 @@ merge requestとpull request の違い
 
 - Refs: [GitLab flowから学ぶワークフローの実践 開発手法・プロジェクト管理 POSTD](http://postd.cc/gitlab-flow/)
 - Refs: [git - Pull request vs Merge request - Stack Overflow](http://stackoverflow.com/questions/22199432/pull-request-vs-merge-request)
+
