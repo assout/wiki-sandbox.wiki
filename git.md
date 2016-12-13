@@ -477,7 +477,10 @@ Categories: []
     Refs: [gitでリモートのブランチにローカルを強制一致させたい時 - Qiita](http://qiita.com/ms2sato/items/72b48c1b1923beb1e186)
 
 - detached HEAD状態から元に戻すコマンド
-    [detached HEAD状態から元に戻すコマンド (git, checkout, fix a detached HEAD, .git/HEAD, refs/heads/master) - いろいろ備忘録日記](http://devlights.hatenablog.com/entry/20130417/p1)
+
+        git checkout master
+
+    Refs: [detached HEAD状態から元に戻すコマンド (git, checkout, fix a detached HEAD, .git/HEAD, refs/heads/master) - いろいろ備忘録日記](http://devlights.hatenablog.com/entry/20130417/p1)
 
 - 1ファイルだけ別のブランチから持ってくる
 
