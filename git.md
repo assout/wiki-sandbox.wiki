@@ -444,6 +444,7 @@ Categories: []
         git push -f
 
     Refs: [gitの歴史に残っているユーザー名やメールアドレスを書き換える deadwood](http://www.d-wood.com/blog/2013/10/22_4900.html)
+
 - Forkしたリポジトリを本家リポジトリに追従、追跡する
     - 追従するFork元を追加
 
@@ -493,6 +494,14 @@ Categories: []
         git rebase --onto master(正しい派生元) develop(誤った派生元) topic(適用先ブランチ)
 
     Refs: [git rebase \-\-onto で派生元ブランチの変更 - northaven](http://yamayo.github.io/blog/2013/12/01/git-rebase-onto/)
+
+- git の履歴とワークツリーの両方から削除
+
+        git filter-branch -f --index-filter 'git rm --ignore-unmatch filename' HEAD
+
+- git の履歴を削除してワークツリーには残す
+
+        git filter-branch -f --index-filter 'git rm --cached --ignore-unmatch filename' HEAD
 
 ## Configuration
 
