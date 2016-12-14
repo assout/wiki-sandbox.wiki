@@ -713,12 +713,20 @@ Refs: [DigiLoog » Linuxの各圧縮コマンド実行速度と圧縮率を測�
 
     - tailで複数ファイルを監視できる
 
-        tail -f foo bar
+            tail -f foo bar
 
     - lessで行折り返さない
 
-        less -S hoge
-        <pre># or lessで起動後-S</pre>
+            less -S hoge
+            <pre># or lessで起動後-S</pre>
+
+    - 次のファイルを読む
+
+            :n
+
+    - 前のファイルを読む
+
+            :p
 
 - ln - (シンボリック）リンクを貼る
         - シンボリックリンク

@@ -36,6 +36,10 @@ Categories:[]
 
         \e
 
+- 拡張表示
+
+        \x
+
 - セッションを確認
 
         SELECT * FROM pg_stat_activity;
