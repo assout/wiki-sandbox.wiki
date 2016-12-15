@@ -131,6 +131,10 @@ UncheckedIOException例外クラスは、従来からある検査例外java.io.I
 
         javadoc -d D:/admin/Desktop/javadoc -encoding "utf-8" -charset "utf-8" *.java
 
+- jar解凍
+
+        jar xvf hoge.jar
+
 - jarの中身を確認
 
         jar tf hoge.jar
