@@ -176,14 +176,16 @@ Refs:
 
         tmux kill-server
 
+- ログ取得開始
+
+        <C-s><C-p>
+
+- ログ取得終了
+
+        <C-s>P
+
 #### Plug-ins
 
-- List
-    - tmux-logging
-        - Logging toggle(start/end): `prefix + shift + p`
-        - Screen capture: `prefix + alt + p`
-        - Save complete history: `prefix + alt + shift + p`
-        - Clear pane history: `prefix + alt + c`
 - tpm (Tmux Plugin Manager)
     - インストール
 
