@@ -48,3 +48,7 @@ Categories:[]
 
         SELECT pg_terminate_backend(pid) FROM pg_stat_activity WHERE datname = 'DB名' AND pid <> pg_backend_pid();
 
+- ダンプ取得
+
+        pg_dump -U ${user} ${db} > ${output}
+

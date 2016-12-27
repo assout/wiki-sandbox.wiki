@@ -45,3 +45,8 @@ Categories: []
 - データの全削除
 
         curl -XDELETE 'http://localhost:9200/*'
+
+- クラスの状態確認
+
+        curl -XGET http://localhost:9200/_cluster/state?pretty
+
