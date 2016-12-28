@@ -292,7 +292,7 @@ Note:
 
 プロキシ設定
 
-${HOME}/.npmrcを作成
+/c/Users/.npmrcを作成 (${HOME}だとみてくれないっポイ)
 
     proxy={proxy url}
     registry=http://registry.npmjs.org/
@@ -308,6 +308,8 @@ ${HOME}/.npmrcを作成
     markdown-html \
     markdown-to-slides \
     tldr \
+
+TODO npmのバージョンを上げたいとき`npm i -g npm@latest-2`でglobalに入れようとするとエラーになるので、globalにしなければ入れれそう
 
 ##### Install with gem
 
