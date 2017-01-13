@@ -156,6 +156,12 @@ Categories: []
 
         =RIGHT(CELL("filename",A2),LEN(CELL("filename",A2))-FIND("]",CELL("filename",A2)))
 
+## Idiom
+
+- 連番生成
+
+        =IF(ISTEXT(A1), 1, A1+1)
+
 ## Useful Feature
 
 - ホーム
