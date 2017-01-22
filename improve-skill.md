@@ -1,4 +1,4 @@
-# Improve skill
+# Improve skill (yatteiki)
 
 Date: 2015-09-05 21:34
 Tags: []
@@ -40,3 +40,32 @@ Me
         Grammar
             [Mr. Evine の中学英文法を修了するドリル]
 ```
+
+## yatteiki (やっていき)
+
+- Management
+    - Project management
+    - Scrum
+- Development
+    - Design
+    - Coding
+        - Java
+        - Golang
+        - JavaScript
+        - Node.js
+    - Software testing
+        - JSTQB
+
+## Golang
+
+- 入門
+    - [x] [Go言語の初心者が見ると幸せになれる場所　#golang - Qiita](http://qiita.com/tenntenn/items/0e33a4959250d1a55045)
+    - [ ] [A Tour of Go](https://go-tour-jp.appspot.com/)
+    - [ ] [はじめてのGo―シンプルな言語仕様，型システム，並行処理：特集｜gihyo.jp … 技術評論社](http://gihyo.jp/dev/feature/01/go_4beginners)
+    - [ ] [みんなのGo言語[現場で使える実践テクニック] | 松木雅幸, mattn, 藤原俊一郎, 中島大一, 牧大輔, 鈴木健太 | 工学 | Kindleストア | Amazon](https://www.amazon.co.jp/dp/B01LMS7B1O/ref=dp-kindle-redirect?_encoding=UTF8&btkr=1)
+- 実践
+    - [ ] todo.txt-cli のgolang実装
+    - [ ] remark.jsのホスティングサービス
+
+
+
