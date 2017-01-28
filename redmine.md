@@ -56,28 +56,25 @@ TODO: 整理
 
 以下の軸でカスタムクエリ作る
 
-`{tracker} - {version}`
+- Filters
+    - Tracker
+    - Version※あれば
+    - Status
+- Options
+    - Columns
+        - Parent task ※表示しないと階層関係がみえないため
+    - Group results by: Assignee \*ただし階層関係が見えなくなるためFilter条件によっては未指定
 
-- 対象バージョン
-- グループ条件 = 担当者
-- 作成者 = 自分, グループ条件=担当者
-- トラッカーq=qバグ
-- トラッカー=Issue
-- 警告 - タスク粒度大 - 着手予定日が過去
-- 警告 - タスク粒度大 - 着手予定日が未来
-- ウォッチャー=自分
+Examples
 
-Status
-
-- all
-- doing
-- open
-- unresolved
-
-Example
-
-- Bugs - v1.0
-- Bugs - v2.0
-- Tasks - v1.0
+- All - New
+- All - In Progress
+- All - Resolved
+- Feature - New
+- Feature - In Progress
+- Feature - Resolved
+- Bugs - New
+- Bugs - In Progress
+- Bugs - Resolved
 
 

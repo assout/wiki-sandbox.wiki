@@ -146,7 +146,12 @@ Categories: []
 
             =MAX(OFFSET(B6,0,0,4,1))
 
-### Complex
+- VLOOKUP - 配列の左端列で特定の値を検索し、対応するセルの値を返します
+    - 部分一致
+
+            =VLOOKUP(A1 & "*", B1:C10, 2, FALSE)
+
+## Idiom
 
 - 列名を利用してVLOOKUP
 
@@ -155,8 +160,6 @@ Categories: []
 - シート名を取得
 
         =RIGHT(CELL("filename",A2),LEN(CELL("filename",A2))-FIND("]",CELL("filename",A2)))
-
-## Idiom
 
 - 連番生成
 

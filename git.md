@@ -169,6 +169,12 @@ Categories: []
         \* 簡単ならmergetool使わなくても良い
         \* commitメッセージは勝手に入れてくれる
 
+- conflictするか確かめるだけ
+
+        git merge ${branch} --no-commit
+        # git merge origin/master --no-commit
+        git merge --abort
+
 ### log - コミットログを見る
 
 - 変更のあったファイル名を表示する
@@ -322,6 +328,8 @@ Categories: []
 
 ### clean - 追跡対象外ファイルの削除
 
+#### clean - 追跡対象外ファイルの削除
+
 - 確認
 
         git clean -n
@@ -469,11 +477,12 @@ Categories: []
 
     Refs: [git diffで新規追加したファイルをdiff結果に含める RainbowDevilsLand](http://rainbowdevil.jp/?p=1247)
 
-- Gitでリモートのブランチにローカルを強制一致させたい時
+- Gitでリモート(remote)のブランチにローカルを強制一致させたい時
 
         git fetch origin
-        git reset --hard origin/master
+        git reset --hard origin/${branch}
         # masterブランチの場合
+        # git reset --hard origin/master
 
     Refs: [gitでリモートのブランチにローカルを強制一致させたい時 - Qiita](http://qiita.com/ms2sato/items/72b48c1b1923beb1e186)
 
