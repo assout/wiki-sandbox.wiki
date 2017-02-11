@@ -168,6 +168,28 @@ Refs:
 
         pandoc -s hogehohe.md -o hogehohe.textile
 
+### jid
+
+    jid < foo.json
+    echo '{"aa":"2AA2","bb":{"aaa":[123,"cccc",[1,2]],"c":321}}'| jid
+
+### socat
+
+Refs: [socat を使うと各種ソケットの操作が捗りまくる件 | CUBE SUGAR STORAGE](http://momijiame.tumblr.com/post/48934531325/socat-%E3%82%92%E4%BD%BF%E3%81%86%E3%81%A8%E5%90%84%E7%A8%AE%E3%82%BD%E3%82%B1%E3%83%83%E3%83%88%E3%81%AE%E6%93%8D%E4%BD%9C%E3%81%8C%E6%8D%97%E3%82%8A%E3%81%BE%E3%81%8F%E3%82%8B%E4%BB%B6)
+
+- Echoサーバを立てる
+
+        # サーバ
+        socat -v tcp-listen:8080,fork system:cat
+        # アクセス
+        telnet localhost 8080
+
+- TCPクライアントとして使う
+
+        socat -v tcp-listen:8080,fork system:cat
+        socat STDIN tcp-connect:localhost:8080
+        HELLO
+
 ### tmux
 
 #### Commands
