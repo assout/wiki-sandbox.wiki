@@ -1027,6 +1027,7 @@ Refs: [DigiLoog » Linuxの各圧縮コマンド実行速度と圧縮率を測�
 - find結果などのファイル名のみ取得する
 
         find . -name '*.deb' | xargs -n1 basename
+        find . -name '*.deb' -printf "%f\n" # gnu findのみ
 
 - find結果などのディレクトリ名のみ取得する
 
