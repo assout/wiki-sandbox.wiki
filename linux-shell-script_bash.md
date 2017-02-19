@@ -44,6 +44,7 @@ Categories:[]
 
     - 標準出力とエラー出力両方をリダイレクト :
 
+            command >& /dev/null
             command > /dev/null 2>&1
 
     - 標準出力とエラー出力両方を別コマンドに渡す :
