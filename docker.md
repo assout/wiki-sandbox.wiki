@@ -120,7 +120,7 @@ Categories: []
 
 ### Ubuntu-sshd
 
-Refs. https://hub.docker.com/r/rastasheep/ubuntu-sshd/
+Refs. <https://hub.docker.com/r/rastasheep/ubuntu-sshd/>
 
     # run
     docker run -d -p 22:22 --name test_sshd rastasheep/ubuntu-sshd:14.04

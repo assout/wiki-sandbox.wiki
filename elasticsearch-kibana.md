@@ -1,4 +1,4 @@
-# Elasticsearch Kibana 
+# Elasticsearch Kibana
 
 Date: 2016-10-27 00:21
 Tags: []
