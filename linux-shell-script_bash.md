@@ -120,6 +120,22 @@ Categories:[]
     Refs: [シェルスクリプトで三項演算子ぽいやつ - harry’s memorandum](http://dharry.hatenablog.com/entry/2014/05/20/023644)
     - -> shellcheckで警告出る。厳密にはダメみたい。Refs: [SC2015 · koalaman/shellcheck Wiki · GitHub](https://github.com/koalaman/shellcheck/wiki/SC2015)
 
+- グルーピングとサブシェル
+    - サブシェル
+
+            (CMD1; CMD2; CMDn) > hoge.out
+
+    - グルーピング
+
+            { CMD1; CMD2; CMDn; } > hoge.out
+    - 違い
+        - {}はコマンドの前後に空白が必要
+        - {}は最終コマンドの後にも;が必要
+        - ()はサブシェルで実行される
+            - つまり別プロセスで実行される
+            - { cd /tmp; ls } > hoge.outしたら実行後のpwdは/tmpになるが、(cd /tmp; ls) > hoge.out実行後のpwdは変わらない
+    - Refs. [割りと便利だけど微妙に忘れがちなbashのコマンド・チートシート - Qiita](http://qiita.com/jpshadowapps/items/d6f9b55026637519347f)
+
 ### 特殊変数
 
 - reference : [bash - 特殊変数 - あんみのの備忘録](http://d.hatena.ne.jp/anmino/20090802/1249206149)
