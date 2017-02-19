@@ -1,4 +1,4 @@
-# Linux / Shell script
+# Linux / Shell script / Bash
 
 Date: 2014-09-09 13:34
 Tags:[]
