@@ -10,73 +10,73 @@ Categories: []
 
 ### List
 
-- _AutoPagerize_
-- _Defenestrate_
-- _Disable Extensions Temporarily_
-- _Fire Shot_ : 1ページ内スクロールしてきゃぷれる。1回毎に保存先聞かれるけど他にいいのも無さそうなので。
-- _Github Toc_
-- _IE Tab_ : 印刷プレビューを見るためにも使用
-- _Instant Translate_
-- _JSONView_
-- _LastPass_
-- _LivePage_
-- _Markdown Linker_ : markdownでの[title]<url>形式を作成してくれる。
-- _Moqups_
-- _Octotree_
-- _PlantUML Viewer_
-- _Postman_
-- _Save to Pocket_
-- _Scrum for Trello_
-- _Session Buddy_
-- _Stylish_
-- _Web Cliper for Trello_
-- _Wiki Search for GitHub_
-- _ZenHub_ : 試験運用中
-- _ato-ichinen_
-- _cVim(chromium-vim)_
-- _firenavi-addon_
-- _japanese-search_
-- _jsshell_
-- _textlint_
-- _μBlock Origin_
-- _カラフル英語品詞分類_
+- `AutoPagerize`
+- `Defenestrate`
+- `Disable Extensions Temporarily`
+- `Fire Shot` : 1ページ内スクロールしてきゃぷれる。1回毎に保存先聞かれるけど他にいいのも無さそうなので。
+- `Github Toc`
+- `IE Tab` : 印刷プレビューを見るためにも使用
+- `Instant Translate`
+- `JSONView`
+- `LastPass`
+- `LivePage`
+- `Markdown Linker` : markdownでの[title]<url>形式を作成してくれる。
+- `Moqups`
+- `Octotree`
+- `PlantUML Viewer`
+- `Postman`
+- `Save to Pocket`
+- `Scrum for Trello`
+- `Session Buddy`
+- `Stylish`
+- `Web Cliper for Trello`
+- `Wiki Search for GitHub`
+- `ZenHub` : 試験運用中
+- `ato-ichinen`
+- `cVim(chromium-vim)`
+- `firenavi-addon`
+- `japanese-search`
+- `jsshell`
+- `textlint`
+- `μBlock Origin`
+- `カラフル英語品詞分類`
 
 ### Display order
 
-1. _Save to Pocket_
-1. _Web Cliper for Trello_
-1. _Session Buddy_
-1. _Instant Translate_
-1. _IE Tab_
-1. _LivePage_
-1. _ato-ichinen_
-1. _japanese-search_
-1. _PlantUML Viewer_
-1. _Octotree_
-1. _μBlock Origin_
-1. _Defenestrate_
-1. _AutoPagerize_
-1. _cVim(chromium-vim)_
-1. _JSONView_
-1. _Markdown Linker_
-1. _Wiki Search for GitHub_
-1. _Github Toc_
-1. _Stylish_
-1. _カラフル英語品詞分類_
-1. _LastPass_
-1. _Scrum for Trello_
-1. _Disable Extensions Temporarily_
+1. `Save to Pocket`
+1. `Web Cliper for Trello`
+1. `Session Buddy`
+1. `Instant Translate`
+1. `IE Tab`
+1. `LivePage`
+1. `ato-ichinen`
+1. `japanese-search`
+1. `PlantUML Viewer`
+1. `Octotree`
+1. `μBlock Origin`
+1. `Defenestrate`
+1. `AutoPagerize`
+1. `cVim(chromium-vim)`
+1. `JSONView`
+1. `Markdown Linker`
+1. `Wiki Search for GitHub`
+1. `Github Toc`
+1. `Stylish`
+1. `カラフル英語品詞分類`
+1. `LastPass`
+1. `Scrum for Trello`
+1. `Disable Extensions Temporarily`
 
 ### Unused
 
-- _Disconnect_ : @office での基本認証ダイアログ問題対策。-> ソーシャルウィジェットが原因ぽかったので入れたら一切でなくなったので最高っぽい。
+- `Disconnect` : @office での基本認証ダイアログ問題対策。-> ソーシャルウィジェットが原因ぽかったので入れたら一切でなくなったので最高っぽい。
     - TODO: 外しても出なくなったっぽい？
-- _Google Translate_
+- `Google Translate`
     - 翻訳のポップアップ : すぐにポップアップを表示する。
-- _IE Tab Multi (Enhance)_ : 最新のchromeでは使えないためIE Tabに以降
-- _Weblioポップアップ英和辞典_ : Chromeのtask manager見ると常に通信が発生してそう。。。 : 重い
+- `IE Tab Multi (Enhance)` : 最新のchromeでは使えないためIE Tabに以降
+- `Weblioポップアップ英和辞典` : Chromeのtask manager見ると常に通信が発生してそう。。。 : 重い
     - ポップアップのON/OFF : Shift+Eで表示.
-- _Vichrome_ : cVim に乗り換え
+- `Vichrome` : cVim に乗り換え
     - General
         - Disable auto focus when page is opend : checked
         - Use Migemo Search : checked
@@ -85,7 +85,7 @@ Categories: []
         - Use f-Mode Animation : unchecked
     - Key Mapping
         - setup from GitHub managed dotfiles.
-- _Shortcut Manager_ : Vichrome でのマッピングキーを無効にするため(誤爆防止) : Vichrome 使わなくなったので不要
+- `Shortcut Manager` : Vichrome でのマッピングキーを無効にするため(誤爆防止) : Vichrome 使わなくなったので不要
     - Ctrl + F : 1ページ下へ
     - Ctrl + H : 左のタブを選択する
     - Ctrl + J : JavaScript:document.forms[0].submit()
@@ -94,7 +94,7 @@ Categories: []
     - Ctrl + Shit + H : 左のタブを閉じる
     - Ctrl + Shit + L : 右のタブを閉じる
     - Ctrl + Shit + O : 他のタブを閉じる
-- _Screencastify_ : 画面キャプチャ(一部無料) : gif化が有料っぽいので
+- `Screencastify` : 画面キャプチャ(一部無料) : gif化が有料っぽいので
 
 ### Details
 
