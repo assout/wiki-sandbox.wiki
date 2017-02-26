@@ -1,20 +1,3 @@
-# Memolist [![Build Status](https://travis-ci.org/assout/memolist.svg?branch=master)](https://travis-ci.org/assout/memolist)
+# Wiki sandbox
 
-## How to install
-
-Linux
-
-```
-git clone https://github.com/assout/memolist.wiki.git
-cd memolist.wiki
-./symlink.sh
-```
-
-## References
-
-- [glidenote/memolist.vim · GitHub](https://github.com/glidenote/memolist.vim)
-- [GitBook · Writing made easy](https://www.gitbook.com/)
-
-## TODOs
-
-- ある程度各ファイル内の構成を統一する（e.g. Description -> Settings -> Tipsとか）
+hoge
